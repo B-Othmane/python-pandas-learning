@@ -1,0 +1,8 @@
+customer_id,customer_name,city,country,signup_date
+ c001 ,Example Customer 1,Casablanca,Morocco,2024-11-04
+C001,Example Customer 1,Casablanca,Morocco,2024-11-04
+C002,Example Customer 2,Rabat,Morocco,2024-12-06
+C003,Example Customer 3,Rabat,Morocco,2025-01-12
+C003,Example Customer 3,Fes,Morocco,2025-01-12
+,Example Customer 4,Agadir,Morocco,2025-02-01
+,Example Customer 5,Tanger,Morocco,2025-02-02

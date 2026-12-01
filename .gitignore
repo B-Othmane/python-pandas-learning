@@ -1,0 +1,14 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+demo_output/
+student_analyzer/data/
+student_analyzer/exports/
+*.csv
+!retail_pipeline/fixtures/*.csv
+!student_analyzer/examples/*.csv
+*.xlsx
+*.xls
+*.zip

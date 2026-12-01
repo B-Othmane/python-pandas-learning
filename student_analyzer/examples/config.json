@@ -1,0 +1,5 @@
+{
+  "subjects": ["Math", "Programming", "Physics", "Statistics", "English"],
+  "weights": [0.2, 0.3, 0.2, 0.2, 0.1],
+  "IDs": [1, 2, 3, 4, 5, 6]
+}

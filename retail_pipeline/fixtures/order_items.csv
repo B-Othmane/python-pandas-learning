@@ -1,0 +1,8 @@
+order_item_id,order_id,product_id,quantity,unit_price
+I001,O001,P001,2,25
+I002,O001,P002,1,12
+I003,O002,P002,3,10
+I004,O003,P001,1,27
+I005,O001,P099,1,16
+I006,O004,P001,1,26
+I007,O002,,1,7

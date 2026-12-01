@@ -1,0 +1,4 @@
+payment_id,order_id,payment_method,payment_amount,payment_status,payment_date
+PAY001,O001,Visa Credit,42,Paid,2025-04-01
+PAY002,O001,PayPal,20,Paid,2025-04-01
+PAY003,O003,e-wallet,27,Paid,2025-04-02

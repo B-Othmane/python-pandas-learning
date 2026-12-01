@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,order_status
+O001,C001,2025-04-01,Delivered
+O002,C002,2025-04-02,Pending
+O003,C099,2025-04-02,Complete
+O004,C003,2025-04-03,Complete
+O005,,2025-04-03,Complete
