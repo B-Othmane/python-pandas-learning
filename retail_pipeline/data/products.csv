@@ -1,0 +1,324 @@
+product_id,product_name,category,unit_price,unit_cost
+P0001,Wireless Mouse 101,Electronics,109.83,84.0
+P0002,Storage Basket 102, home & kitchen ,100.56,58.37
+P0003,Face Cleanser 103,Beauty,15.62,8.65
+P0004,Yoga Mat 104,Sports,25.9,16.41
+P0005,Business Handbook 105,Books,45.63,29.9
+P0006,Building Blocks 106,Toys,72.69,43.66
+P0007,Notebook Pack 107,Office,89.43,53.33
+P0008,Basic T-Shirt 108,Clothing,39.06,21.92
+P0009,Pet Bowl 109,Pet Supplies,28.89,18.47
+P0010,Plant Pot Set 110,Garden,54.94,38.44
+P0011,Mechanical Keyboard 111,Electronics,61.92,47.51
+P0012,Kitchen Scale 112,Home & Kitchen,159.89,111.79
+P0013,Moisturizer 113,Beauty,27.17,17.62
+P0014,Resistance Bands 114,Sports,46.22,29.06
+P0015,Python Basics Book 115,Books,13.92,8.14
+P0016,Puzzle Set 116,Toys,14.75,unknown
+P0017,Gel Pen Set 117,Office,117.66,87.72
+P0018,Hoodie 118,Clothing,98.48,75.08
+P0019,Dog Lead 119,Pet Supplies,13.92,9.97
+P0020,Garden Gloves 120,Garden,35.28,21.35
+P0021,USB-C Hub 121,Electronics,160.0,99.49
+P0022,Coffee Mug Set 122, home & kitchen ,336.46,183.5
+P0023,Shampoo 123,Beauty,25.22,18.29
+P0024,Football 124,Sports,36.07,21.72
+P0025,World History Guide 125,Books,18.2,10.14
+P0026,Toy Car 126,Toys,100.06,56.43
+P0027,Desk Organizer 127,Office,46.81,29.42
+P0028,Baseball Cap 128,Clothing,18.77,11.02
+P0029,Cat Toy Set 129,Pet Supplies,47.52,31.3
+P0030,Watering Can 130,Garden,22.63,17.27
+P0031,Bluetooth Speaker 131,Electronics,449.57,248.06
+P0032,Chef Knife Set 132,Home & Kitchen,86.62,56.14
+P0033,Body Lotion 133,Beauty,14.66,9.68
+P0034,Skipping Rope 134,Sports,38.95,26.5
+P0035,Mystery Novel 135,Books,7.17,4.85
+P0036,Board Game 136,Toys,20.44,13.54
+P0037,Stapler 137,Office,13.73,10.35
+P0038,Casual Socks 138,Clothing,51.18,28.52
+P0039,Pet Blanket 139,Pet Supplies,90.97,49.97
+P0040,Hand Trowel 140,Garden,28.45,19.06
+P0041,Power Bank 141, electronics ,171.43,94.93
+P0042,Desk Lamp 142,Home & Kitchen,41.88,28.47
+P0043,Sunscreen 143,Beauty,-25.0,10.59
+ p0044 , gym gloves 144 , sports ,132.06,72.32
+P0045,Cooking Guide 145,Books,63.51,37.75
+P0046,Plush Bear 146,Toys,78.78,44.78
+P0047,Printer Paper 147, office ,23.0,12.56
+P0048,Light Jacket 148,Clothing,20.01,12.58
+P0049,Grooming Brush 149,Pet Supplies,61.16,35.15
+P0050,Garden Hose 150,Garden,141.41,78.12
+P0051,Smart Lamp 151,Electronics,229.1,133.04
+P0052,Bath Towel Set 152,Home & Kitchen,315.05,190.97
+P0053, lip balm 153 ,Beauty,76.99,49.28
+P0054,Sports Bottle 154,Sports,226.27,123.35
+P0055, design workbook 155 ,Books,23.02,13.06
+P0056,Art Kit 156,,29.82,18.85
+P0057,Document Folder 157,Office,7.87,6.1
+P0058,Canvas Tote 158,Clothing,145.09,80.25
+P0059,Treat Pouch 159,Pet Supplies,34.15,26.41
+P0060,Pruning Shears 160,Garden,60.01,36.46
+P0061,Webcam 161,Electronics,178.28,99.25
+P0062,Food Container Set 162,Home & Kitchen,40.38,26.54
+P0063,Hair Serum 163,Beauty,66.84,51.15
+P0064,Training Cone Set 164,Sports,152.78,99.09
+P0065,Science Almanac 165,Books,31.47,20.12
+P0066,Science Kit 166,Toys,87.4,53.21
+P0067,Whiteboard Set 167,Office,28.1,20.0
+P0068,Polo Shirt 168,Clothing,23.02,12.98
+P0069,Pet Bed 169,Pet Supplies,18.51,11.87
+P0070,Seed Starter Kit 170,Garden,231.14,179.0
+P0071,Earbuds 171,Electronics,110.95,62.57
+P0072,Electric Kettle 172,Home & Kitchen,21.11,13.79
+P0073,Face Mask Set 173,Beauty,24.03,13.58
+P0074,Foam Roller 174,Sports,84.52,-12.0
+P0075,Travel Essays 175,Books,24.75,16.13
+P0076,Card Game 176,Toys,13.44,9.47
+P0077,Desk Pad 177,Office,91.02,55.37
+P0078,Sweatshirt 178,Clothing,201.02,124.33
+P0079,Travel Bowl 179,Pet Supplies,39.06,25.81
+P0080,Outdoor Lantern 180,Garden,248.17,173.03
+P0081,Portable SSD 181,Electronics,682.42,387.29
+P0082,Cushion Set 182,Home & Kitchen,264.38,173.56
+P0083,Hand Cream 183,Beauty,33.94,22.21
+P0084,Running Belt 184,Sports,21.84,12.16
+P0085,Finance Primer 185,Books,43.71,27.47
+P0086,Model Plane 186,Toys,13.18,8.54
+P0087,Marker Pack 187,Office,41.98,28.97
+P0088,Beanie 188,Clothing,153.5,93.18
+P0089,Scratch Pad 189,Pet Supplies,10.79,6.25
+P0090,Plant Stand 190,Garden,79.84,54.43
+P0091,Charging Dock 191,Electronics,135.79,79.22
+P0092,Wall Clock 192,Home & Kitchen,142.39,106.26
+P0093,Body Wash 193,Beauty,52.94,33.1
+P0094,Dumbbell Set 194,Sports,96.33,52.34
+P0095,Language Workbook 195,Books,9.77,5.88
+P0096,Magnetic Tiles 196,Toys,127.24,72.83
+P0097,File Box 197,Office,100.05,60.57
+P0098,Sports Shorts 198,Clothing,159.32,106.58
+P0099,Pet Shampoo 199,Pet Supplies,48.87,29.73
+P0100,Garden Tool Set 200,Garden,43.71,24.71
+P0101,Wireless Mouse 201,Electronics,121.8,94.33
+P0102,Storage Basket 202,Home & Kitchen,294.54,174.24
+P0103,Face Cleanser 203,Beauty,38.92,27.56
+P0104,Yoga Mat 204,Sports,97.97,62.9
+P0105,Business Handbook 205, books ,11.12,6.15
+P0106,Building Blocks 206,Toys,93.27,62.08
+P0107,Notebook Pack 207,Office,9.12,5.38
+P0108,Basic T-Shirt 208,Clothing,40.85,28.91
+P0109,Pet Bowl 209,Pet Supplies,20.46,11.35
+P0110,Plant Pot Set 210,Garden,73.09,55.19
+P0111,Mechanical Keyboard 211, electronics ,154.6,115.72
+P0112,Kitchen Scale 212,Home & Kitchen,392.78,239.88
+P0113,Moisturizer 213,Beauty,34.59,23.48
+P0114,Resistance Bands 214,Sports,84.37,45.96
+P0115,Python Basics Book 215,Books,10.35,5.97
+P0116,Puzzle Set 216, toys ,49.96,27.86
+P0117,Gel Pen Set 217,Office,78.64,44.91
+P0118,Hoodie 218,Clothing,150.24,
+P0119,Dog Lead 219,Pet Supplies,82.61,49.58
+P0120,Garden Gloves 220, garden ,159.47,102.56
+P0121,USB-C Hub 221,Electronics,305.74,233.43
+P0122,Coffee Mug Set 222,Home & Kitchen,63.86,44.12
+P0123,Shampoo 223,Beauty,74.04,48.87
+P0124,Football 224,Sports,108.19,76.57
+P0125,World History Guide 225,Books,24.95,13.64
+P0126,Toy Car 226,Toys,84.29,49.71
+P0127,Desk Organizer 227,Office,81.51,51.43
+P0128,Baseball Cap 228,Clothing,52.31,38.43
+P0129,Cat Toy Set 229,Pet Supplies,92.76,54.87
+P0130,Watering Can 230,Garden,44.55,25.66
+P0131,Bluetooth Speaker 231,Electronics,347.66,218.65
+P0132,Chef Knife Set 232,Home & Kitchen,30.77,22.09
+P0133,Body Lotion 233,Beauty,12.91,8.5
+P0134,Skipping Rope 234,Sports,184.69,104.2
+P0135,Mystery Novel 235,Books,9.77,7.54
+P0136,Board Game 236,Toys,31.35,21.14
+P0137,Stapler 237,Office,33.36,25.54
+P0138,Casual Socks 238,Clothing,20.36,14.56
+P0139,Pet Blanket 239,Pet Supplies,30.46,19.38
+P0140,Hand Trowel 240,Garden,69.7,54.01
+P0141,Power Bank 241,,444.44,332.67
+P0142,Desk Lamp 242,Home & Kitchen,18.14,13.51
+P0143,Sunscreen 243,Beauty,26.38,17.43
+P0144,Gym Gloves 244,Sports,23.43,16.2
+P0145,Cooking Guide 245,Books,11.03,7.06
+P0146,Plush Bear 246,Toys,18.69,12.37
+P0147,Printer Paper 247,Office,20.68,12.96
+P0148,Light Jacket 248,Clothing,10.93,8.13
+P0149,Grooming Brush 249,Pet Supplies,72.94,52.6
+P0150,Garden Hose 250,Garden,43.75,25.23
+P0151, smart lamp 251 ,Electronics,496.69,345.74
+P0152,Bath Towel Set 252,Home & Kitchen,51.36,32.33
+P0153,Lip Balm 253,Beauty,21.35,11.89
+P0154,Sports Bottle 254,Sports,95.27,74.11
+P0155,Design Workbook 255,Books,64.2,36.06
+P0156,Art Kit 256, toys ,183.69,108.46
+P0157,Document Folder 257,Office,15.31,9.18
+P0158,Canvas Tote 258,Clothing,238.47,168.74
+P0159,Treat Pouch 259,Pet Supplies,11.83,8.45
+P0160,Pruning Shears 260,Garden,17.4,12.68
+P0161,Webcam 261,Electronics,481.49,350.11
+P0162,Food Container Set 262,Home & Kitchen,195.49,112.32
+P0163,Hair Serum 263,Beauty,11.29,6.54
+P0164,Training Cone Set 264, sports ,23.81,16.04
+P0165,Science Almanac 265,Books,35.75,20.7
+P0166,Science Kit 266,Toys,14.91,8.49
+P0167,Whiteboard Set 267,Office,17.53,9.48
+P0168,Polo Shirt 268,Clothing,122.87,75.69
+P0169,Pet Bed 269,Pet Supplies,50.57,27.45
+P0170,Seed Starter Kit 270,Garden,231.74,143.52
+ p0171 ,Earbuds 271,Electronics,151.18,97.6
+P0172,Electric Kettle 272,Home & Kitchen,219.61,119.91
+P0173,Face Mask Set 273,Beauty,49.72,29.13
+P0174,Foam Roller 274, sports ,22.9,14.88
+P0175,Travel Essays 275,Books,21.51,12.34
+P0176,Card Game 276,Toys,13.08,8.16
+P0177,Desk Pad 277,Office,10.51,6.34
+P0178,Sweatshirt 278,Clothing,28.2,20.21
+P0179,Travel Bowl 279,Pet Supplies,29.89,22.81
+P0180,Outdoor Lantern 280,,34.77,25.72
+P0181,Portable SSD 281,Electronics,409.02,248.99
+P0182,Cushion Set 282,Home & Kitchen,22.19,14.16
+P0183,Hand Cream 283,Beauty,63.03,42.62
+P0184,Running Belt 284,Sports,59.08,37.34
+P0185,Finance Primer 285,Books,38.56,26.86
+P0186,Model Plane 286,Toys,31.95,21.95
+P0187,Marker Pack 287,Office,87.16,63.69
+P0188,Beanie 288,Clothing,51.78,29.73
+P0189,Scratch Pad 289,Pet Supplies,0.0,39.13
+P0190,Plant Stand 290,Garden,263.79,151.82
+P0191,Charging Dock 291,Electronics,284.33,208.46
+P0192,Wall Clock 292,Home & Kitchen,28.34,19.87
+P0193,Body Wash 293,Beauty,94.08,59.64
+P0194,Dumbbell Set 294,Sports,260.1,168.41
+P0195,Language Workbook 295,Books,14.02,7.94
+P0196,Magnetic Tiles 296,Toys,48.9,29.67
+P0197,File Box 297,Office,11.43,7.91
+P0198,Sports Shorts 298,,121.5,68.93
+P0199,Pet Shampoo 299,Pet Supplies,13.78,9.1
+P0200,Garden Tool Set 300,Garden,46.66,26.04
+P0201,Wireless Mouse 301,Electronics,184.47,104.39
+P0202,Storage Basket 302,Home & Kitchen,28.29,21.97
+P0203,Face Cleanser 303,Beauty,48.55,32.4
+P0204,Yoga Mat 304,Sports,37.24,22.63
+P0205,Business Handbook 305,Books,54.18,34.23
+P0206,Building Blocks 306,Toys,70.58,N/A
+P0207,Notebook Pack 307,Office,43.24,27.4
+P0208,Basic T-Shirt 308,Clothing,10.26,7.56
+P0209,Pet Bowl 309,Pet Supplies,155.19,96.92
+P0210,Plant Pot Set 310,Garden,303.59,167.1
+P0211,Mechanical Keyboard 311,Electronics,286.79,157.65
+P0212,Kitchen Scale 312,Home & Kitchen,29.68,19.88
+P0213,Moisturizer 313, beauty ,159.69,91.34
+P0214,Resistance Bands 314,Sports,259.57,184.93
+P0215,Python Basics Book 315,Books,9.97,5.77
+P0216,Puzzle Set 316,Toys,187.38,134.81
+P0217,Gel Pen Set 317,Office,64.44,34.85
+P0218,Hoodie 318,Clothing,86.04,50.98
+P0219,Dog Lead 319,Pet Supplies,21.01,12.65
+P0220,Garden Gloves 320,Garden,30.85,17.16
+P0221,USB-C Hub 321,Electronics,160.11,109.71
+P0222,Coffee Mug Set 322,Home & Kitchen,312.72,234.44
+P0223,Shampoo 323,Beauty,21.01,13.63
+P0224,Football 324,Sports,21.4,12.9
+P0225,World History Guide 325,Books,10.62,7.45
+P0226,Toy Car 326,Toys,119.64,79.48
+P0227,Desk Organizer 327, office ,11.91,7.02
+P0228,Baseball Cap 328,Clothing,99.22,74.56
+P0229, cat toy set 329 ,Pet Supplies,124.63,88.25
+P0230,Watering Can 330,Garden,55.91,0
+P0231,Bluetooth Speaker 331,Electronics,180.44,133.54
+ p0232 ,Chef Knife Set 332,Home & Kitchen,137.43,78.96
+P0233,Body Lotion 333,Beauty,14.63,9.2
+P0234,Skipping Rope 334, sports ,20.56,13.82
+P0235,Mystery Novel 335,Books,38.26,20.79
+P0236,Board Game 336,Toys,64.2,40.02
+P0237,Stapler 337,Office,9.93,7.19
+P0238,Casual Socks 338,Clothing,48.27,32.56
+P0239,Pet Blanket 339,Pet Supplies,57.8,42.45
+P0240,Hand Trowel 340,Garden,80.92,62.63
+P0241,Power Bank 341,Electronics,528.97,357.7
+P0242,Desk Lamp 342,Home & Kitchen,305.46,165.44
+P0243,Sunscreen 343,Beauty,66.5,46.83
+P0244,Gym Gloves 344,Sports,184.67,128.67
+P0245,Cooking Guide 345,Books,13.12,7.1
+P0246,Plush Bear 346, toys ,98.95,54.14
+P0247,Printer Paper 347,Office,44.24,33.77
+P0248,Light Jacket 348,Clothing,89.52,51.0
+P0249,Grooming Brush 349,Pet Supplies,44.06,26.33
+P0250,Garden Hose 350,Garden,117.71,86.4
+P0251,Smart Lamp 351,Electronics,277.75,213.79
+P0252,Bath Towel Set 352,Home & Kitchen,329.69,187.2
+P0253,Lip Balm 353,Beauty,30.69,20.07
+P0254,Sports Bottle 354,Sports,35.6,27.36
+P0255,Design Workbook 355,Books,14.45,9.78
+P0256,Art Kit 356,Toys,87.92,51.7
+P0257,Document Folder 357,Office,48.99,35.35
+P0258,Canvas Tote 358, clothing ,41.33,22.48
+P0259,Treat Pouch 359,Pet Supplies,25.81,19.47
+P0260,Pruning Shears 360,Garden,69.1,39.08
+P0261,Webcam 361,Electronics,100.51,68.48
+P0262,Food Container Set 362,Home & Kitchen,52.34,36.29
+P0263,Hair Serum 363,Beauty,32.63,20.53
+ p0264 ,Training Cone Set 364,Sports,16.35,10.16
+P0265,Science Almanac 365, books ,37.46,25.41
+P0266,Science Kit 366,Toys,25.54,14.13
+P0267,Whiteboard Set 367,Office,99999.0,5.34
+P0268,Polo Shirt 368,Clothing,33.43,20.92
+P0269,Pet Bed 369,Pet Supplies,114.78,87.26
+P0270,Seed Starter Kit 370,Garden,82.37,57.6
+P0271,Earbuds 371,Electronics,582.18,321.11
+P0272,Electric Kettle 372,Home & Kitchen,53.68,35.49
+P0273,Face Mask Set 373,Beauty,8.38,6.27
+P0274,Foam Roller 374,Sports,23.83,17.11
+ p0275 ,Travel Essays 375,Books,21.56,15.28
+P0276,Card Game 376,Toys,180.01,103.33
+P0277,Desk Pad 377,Office,8.56,5.16
+P0278, sweatshirt 378 ,Clothing,31.8,24.63
+P0279,Travel Bowl 379,Pet Supplies,39.34,27.09
+P0280,Outdoor Lantern 380,Garden,16.37,9.09
+P0281,Portable SSD 381,Electronics,112.72,64.11
+P0282,Cushion Set 382,Home & Kitchen,28.8,19.86
+P0283,Hand Cream 383,Beauty,17.59,9.74
+P0284,Running Belt 384,Sports,63.54,46.52
+P0285,Finance Primer 385,Books,14.95,11.11
+P0286,Model Plane 386,Toys,51.89,34.0
+P0287,Marker Pack 387,Office,101.89,66.12
+P0288,Beanie 388,Clothing,50.02,30.92
+P0289,Scratch Pad 389,Pet Supplies,34.05,19.5
+P0290,Plant Stand 390,Garden,11.87,9.03
+P0291,Charging Dock 391,Electronics,105.92,57.84
+P0292,Wall Clock 392,Home & Kitchen,235.57,148.72
+P0293,Body Wash 393,Beauty,11.74,6.4
+P0294,Dumbbell Set 394,,69.12,37.64
+P0295,Language Workbook 395,Books,8.22,5.41
+P0296,Magnetic Tiles 396,Toys,75.11,52.54
+P0297,File Box 397,Office,17.23,9.53
+P0298,Sports Shorts 398,Clothing,137.38,83.97
+P0299,Pet Shampoo 399,Pet Supplies,36.11,28.15
+P0300,Garden Tool Set 400,Garden,90.98,59.2
+P0301,Wireless Mouse 401,Electronics,205.04,129.54
+P0302,Storage Basket 402,Home & Kitchen,323.37,176.76
+P0303,Face Cleanser 403,,69.33,45.04
+P0304, yoga mat 404 ,Sports,108.68,61.09
+P0305,Business Handbook 405, books ,48.1,29.66
+P0306,Building Blocks 406,Toys,55.57,36.65
+P0307,Notebook Pack 407,Office,36.34,27.46
+P0308, basic t-shirt 408 ,Clothing,44.21,31.98
+P0309,Pet Bowl 409,Pet Supplies,27.25,20.09
+P0310,Plant Pot Set 410,Garden,84.98,63.08
+P0311,Mechanical Keyboard 411,Electronics,278.79,209.45
+P0312,Kitchen Scale 412,Home & Kitchen,51.11,28.83
+P0313,Moisturizer 413,Beauty,29.67,22.33
+P0314,Resistance Bands 414,Sports,101.28,73.82
+P0315,Python Basics Book 415,Books,31.77,19.58
+P0316,Puzzle Set 416,Toys,155.38,97.88
+P0317,Gel Pen Set 417,Office,26.14,18.2
+P0318,Hoodie 418,Clothing,141.48,84.6
+P0319,Dog Lead 419,Pet Supplies,46.26,30.08
+P0320,Garden Gloves 420,Garden,208.18,150.52
+,Mystery Product,Office,29.99,12.0
+P0089,Scratch Pad 189,Pet Supplies,10.79,6.25
+P0142,Desk Lamp 242,Electronics,18.14,13.51

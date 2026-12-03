@@ -33,6 +33,8 @@ Ajoutez `--interactive` pour examiner les conflits dans le terminal. Pour le cli
 
 Cette version réunit les scripts de traitement d’origine derrière une seule commande et corrige le calcul des indicateurs dérivés. Les données de démonstration sont fictives.
 
+Pour relancer le pipeline sur le [jeu RetailPulse synthétique complet](retail_pipeline/data/), exécutez `python retail_pipeline/run_demo.py --data-dir retail_pipeline/data`. La [note de provenance](retail_pipeline/data/SOURCE_NOTE.md) précise les champs et les problèmes de qualité introduits dans les données.
+
 ## Lancer l’analyseur de résultats scolaires
 
 Après avoir installé les dépendances ci-dessus, initialisez les données fictives et ouvrez l’application dans le terminal.
@@ -51,4 +53,10 @@ L’analyseur calcule les moyennes pondérées, les classements, les percentiles
 - [lessons/](lessons/) et [exercices/](exercices/) regroupent les leçons pandas et les travaux pratiques sur plusieurs tables.
 - [matplotlib/](matplotlib/) contient les scripts de visualisation, exécutables avec les dépendances ci-dessus.
 
-Les scripts d’exercice sont conservés comme traces de l’apprentissage. Certains attendent un fichier CSV ou un classeur local dont le nom figure dans le script. Ces entrées sont distinctes des données incluses avec le pipeline. Pour commencer avec un exercice autonome, exécutez `python exercices/Exercice1.py`.
+Les exercices qui lisent un fichier fournissent leurs données dans le même dossier. Pour les chemins relatifs, lancez le script depuis son dossier. Par exemple, exécutez `cd exercices/Exercice5`, puis `python main.py`.
+
+- Les mesures de manchots proviennent de [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/), sous licence CC0. La leçon sur le filtrage de produits utilise un petit exemple fictif.
+- L’exercice 4 fournit des données de streaming synthétiques et leur [note de provenance](exercices/Exercice4/DATA_SOURCE.md).
+- L’exercice 5 conserve les tables de livres et commandes et remplace les noms des clients par des libellés. La table des clients omet les adresses électroniques et les numéros de téléphone.
+- L’exercice 6 utilise un classeur de livraisons fictives avec les colonnes nécessaires au script.
+- Pour l’exercice 7, lancez `clean_products.py`, `clean_stores.py` et `clean_transactions.py` avant `combine.py` et `main.py`.

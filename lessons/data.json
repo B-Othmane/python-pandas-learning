@@ -1,0 +1,32 @@
+[
+  {
+    "Product": "Phone",
+    "Category": "Electronics",
+    "Price": 250,
+    "Stock": 6
+  },
+  {
+    "Product": "Lamp",
+    "Category": "Furniture",
+    "Price": 35,
+    "Stock": 12
+  },
+  {
+    "Product": "Headphones",
+    "Category": "Electronics",
+    "Price": 42,
+    "Stock": 0
+  },
+  {
+    "Product": "Desk",
+    "Category": "Furniture",
+    "Price": 120,
+    "Stock": 4
+  },
+  {
+    "Product": "Notebook",
+    "Category": "Supplies",
+    "Price": 5,
+    "Stock": 30
+  }
+]

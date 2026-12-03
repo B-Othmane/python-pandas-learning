@@ -8,7 +8,15 @@ student_analyzer/data/
 student_analyzer/exports/
 *.csv
 !retail_pipeline/fixtures/*.csv
+!retail_pipeline/data/*.csv
 !student_analyzer/examples/*.csv
+!lessons/**/*.csv
+!exercices/*/*.csv
+exercices/*/output.csv
+exercices/*/clean_*.csv
+exercices/*/rejected_*.csv
+exercices/*/customer_id_conflicts.csv
 *.xlsx
+!exercices/Exercice6/data.xlsx
 *.xls
 *.zip

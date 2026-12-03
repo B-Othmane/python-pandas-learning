@@ -1,0 +1,44 @@
+Customer_ID,Name,City,Country,Age,Signup_Date,Membership
+C001,Youssef Amrani,Casablanca,Morocco,29,2024-01-15,Premium
+C002,Sara El Idrissi, Rabat,Morocco,34,2024-02-03,Basic
+C003,Omar Benali,casablanca,MOROCCO, 41 ,2023-11-21,premium
+C004,Lina Bennis,Marrakech,Morocco,,2024-03-18,Standard
+C005,Adam Alaoui, CASABLANCA ,morocco,27,2024-13-05, PREMIUM 
+C006,Meryem Tazi,Tangier,Morocco,31,2024-04-22,Basic
+C007,Hamza Naciri,Fes,Morocco,unknown,2024-05-09,Standard
+C008,Imane Chraibi,fes , Morocco ,26,31/02/2024,basic
+C009,Ayoub El Mansouri,Agadir,Morocco,38,2024-06-13,Premium
+C010,Salma Kabbaj,RABAT,Morocco,22,2024-06-29,
+C011,Karim Haddad,Tangier,morocco,45,2024-07-01,Standard
+C012,Nadia Bennani,Marrakesh,Morocco, 30,not_a_date,Premium
+C013,Rayan Saidi,Meknes,Morocco,25,2024-07-19,Basic
+C014,Hajar Lahlou,meknes,MOROCCO,28,2024-08-02,STANDARD
+C015,Bilal Ait Lahcen,Agadir ,Morocco,35,2024-08-17, premium
+C016,Khadija Fassi,Casablanca,Morocco,52,2023/11/07,Basic
+C017,Mehdi Ziani,Oujda,Morocco,31 years,2024-09-11,Standard
+C018,Aya El Khatib,Oujda, MOROCCO,24,2024-09-22,Premium 
+C019,Yassine Berrada,Kenitra,Morocco,,2024-10-05,Basic
+C020,Sofia Rahmani,kenitra,Morocco,33,2024-02-30,Standard
+C021,Amine El Fassi,Tetouan,Morocco,39,2024-10-27,PREMIUM
+C022,Leila Mansouri ,Tetouan ,Morocco,27,2024-11-04,basic 
+C023,Zakaria Rami,,Morocco,44,2024-11-12,Standard
+C024,Nour El Amrani,Safi,,21,2024-11-18,Premium
+C025,Anas Chafik,safi,Morocco,36,2024-12-01, Basic
+C026,Maha Skalli,El Jadida,Morocco,29,2024-12-09,Standard
+C027,Reda Tounsi,el jadida,morocco,forty,2024-12-14,Premium
+C028,Ghita Azzouzi,Casablanca ,Morocco ,23,2025-01-03,
+C029,Othman Belkadi,Rabat,Morocco,48,2025-01-11,Standard
+C030,Asmae Mernissi,MARRAKECH,Morocco, 32 ,2025-01-21,premium
+C031,Ilyas El Gharbi,Tangier,Morocco,27,2025-02-02,Basic
+C032,Hanane Daoudi,Fes,Morocco,55,,Standard
+C033,Samir Jebli,Agadir,Morocco,19,2025-02-19,Premium
+C034,Rim Boussaid,Oujda , Morocco,42,2025-03-01, basic
+C035,Younes Hmida,Casablanca,Morocco,37,2025-03-08,Standard
+C036,Farah Tazi,Rabat ,MOROCCO,28,2025-03-16,Premium
+C037,Adil Benjelloun,Meknes,Morocco,46,2025-03-26,Basic
+C038,Nisrine Khalfi,Kenitra,Morocco,26,2025-04-04,Standard
+C014,Hajar Lahlou,Meknes,Morocco,29,2024-08-02,Premium
+C021,Amine El Fassi,Tetouan,Morocco,39,2024-10-27,PREMIUM
+C029,Othman Belkadi,Rabat,Morocco,48,2025-01-11,Standard
+ C039 ,  Amal Zaki , Casablanca , Morocco , 24 ,2025-04-17, PREMIUM 
+C040,Kamal Idrissi,Rabat,Morocco,,2025-04-31,basic

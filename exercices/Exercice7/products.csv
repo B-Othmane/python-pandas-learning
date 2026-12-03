@@ -1,0 +1,50 @@
+product_id,product_name,category,unit_cost
+P001,Wireless Mouse,Electronics,85.0
+P002,Mechanical Keyboard,electronics,240.0
+P003,USB-C Hub,Electronics,135.0
+P004,Bluetooth Speaker,Electronics,190.0
+P005,Power Bank, ELECTRONICS ,155.0
+P006,Phone Stand,Electronics,42.0
+P007,Desk Lamp,Home,75.0
+P008,Storage Basket,Home,38.0
+P009,Kitchen Scale,Home,92.0
+P010,Water Bottle,Home,34.0
+P011,Bath Towel Set,Home,
+P012,Coffee Mug Set,Home,44.0
+P013,Olive Oil 1L,Grocery,52.0
+P014,Coffee Beans 500g,Grocery,68.0
+P015,Green Tea Box,Grocery,29.0
+P016,Pasta Pack,Grocery,14.0
+P017, Dark Chocolate ,Grocery,18.0
+P018,Mixed Nuts,Grocery,46.0
+P019,Face Cleanser,Beauty,61.0
+P020,Moisturizer,beauty,88.0
+P021,Shampoo,Beauty,49.0
+P022,Body Lotion,Beauty,57.0
+P023,Sunscreen,Beauty,76.0
+P024,Lip Balm,Beauty,21.0
+P025,Yoga Mat,Sports,105.0
+P026,Resistance Bands,Sports,64.0
+P027,Football,Sports,-96.0
+P028,Skipping Rope,Sports,39.0
+P029,Gym Gloves, SPORTS ,55.0
+P030,Sports Bottle,Sports,32.0
+P031,Notebook Pack,Office,28.0
+P032,gel pen set,Office,24.0
+P033,Desk Organizer,Office,48.0
+P034,Stapler,Office,31.0
+P035,Printer Paper,Office,37.0
+P036,Document Folder,Office,19.0
+P037,Building Blocks,Toys,88.0
+P038,Puzzle Set,toys,53.0
+P039,Toy Car,Toys,47.0
+P040,Board Game,Toys,102.0
+P041,Plush Bear,Toys,62.0
+P042,Art Kit,Toys,58.0
+P043,Basic T-Shirt,Clothing,65.0
+P044,Hoodie,,145.0
+P045,Baseball Cap,Clothing,48.0
+P046,Casual Socks,Clothing,22.0
+P047,Light Jacket,Clothing,210.0
+P048,Canvas Tote,Clothing,41.0
+P008,Storage Basket,Home,38.0

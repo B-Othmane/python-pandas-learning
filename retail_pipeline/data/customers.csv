@@ -1,0 +1,2404 @@
+customer_id,customer_name,city,country,signup_date
+C00001,Customer 0001,Eindhoven,Netherlands,2022-09-27
+C00002,Customer 0002,Montreal,Canada,2022-04-24
+C00003,Customer 0003,Marseille,France,2022-09-25
+C00004,Customer 0004,Munich,Germany,2021-12-10
+C00005,Customer 0005,Paris,France,2021-07-22
+C00006,Customer 0006,Valencia,Spain,2021-05-13
+C00007,Customer 0007,Valencia,Spain,2021-09-04
+C00008,Customer 0008,London,United Kingdom,2021-11-13
+C00009,Customer 0009,Chicago,United States,2022-08-12
+C00010,Customer 0010,Utrecht,Netherlands,2021-09-05
+C00011,Customer 0011,Eindhoven,Netherlands,2022-08-15
+C00012,Customer 0012,Valencia,Spain,2021-02-21
+C00013,Customer 0013,Tangier,Morocco,2021-05-05
+C00014,Customer 0014,Barcelona,Spain,2021-02-27
+C00015,Customer 0015,Paris,France,2022-08-24
+C00016,Customer 0016,Edinburgh,United Kingdom,2022-09-13
+C00017,Customer 0017,New York,United States,2022-12-04
+C00018,Customer 0018,Rabat,Morocco,2022-09-13
+C00019,Customer 0019,Madrid,Spain,2022-01-18
+C00020,Customer 0020,Toronto,Canada,2022-05-23
+C00021,Customer 0021,Vancouver,Canada,2022-03-18
+C00022,Customer 0022,Lyon,France,2022-11-14
+C00023,Customer 0023,Calgary,Canada,2022-06-09
+C00024,Customer 0024,Austin,United States,2021-01-09
+C00025,Customer 0025,Eindhoven,Netherlands,2021-02-01
+C00026,Customer 0026,Edinburgh,United Kingdom,2022-01-06
+C00027,Customer 0027,Toulouse,France,2021-04-03
+C00028,Customer 0028,Toulouse,France,2021-05-21
+C00029,Customer 0029,New York,United States,2022-12-05
+C00030,Customer 0030,Austin,United States,2022-04-18
+C00031,Customer 0031,New York,United States,2021-06-27
+C00032,Customer 0032,New York,United States,2021-10-12
+C00033,Customer 0033,Amsterdam,Netherlands,2021-05-25
+C00034,Customer 0034,New York,United States,2022-08-18
+C00035,Customer 0035,Austin,United States,2021-08-03
+C00036,Customer 0036,Rabat,Morocco,2021-07-04
+C00037,Customer 0037,Montreal,Canada,2021-08-07
+C00038,Customer 0038,Munich,Germany,2022-04-26
+C00039,Customer 0039,Toulouse,France,2021-02-09
+C00040,Customer 0040,Montreal,Canada,2022-03-05
+C00041,Customer 0041,London,United Kingdom,2022-01-02
+C00042,Customer 0042,Toulouse,France,2021-12-01
+C00043,Customer 0043,Seville,Spain,2022-04-14
+C00044,Customer 0044,Calgary,Canada,2021-12-04
+C00045,Customer 0045,Austin,United States,2022-11-12
+C00046,Customer 0046,New York,United States,2021-05-24
+C00047,Customer 0047,Los Angeles,United States,2021-02-17
+C00048,Customer 0048,Seville,Spain,2022-09-20
+C00049,Customer 0049,Munich,Germany,2022-05-13
+C00050,Customer 0050,Marseille,France,2022-05-11
+C00051,Customer 0051,Rotterdam,Netherlands,2022-08-14
+C00052,Customer 0052,Manchester,United Kingdom,2022-04-17
+C00053,Customer 0053,Valencia,Spain,2021-08-16
+C00054,Customer 0054,Hamburg,Germany,2021-07-05
+C00055,Customer 0055,Lyon,France,2021-09-06
+C00056,Customer 0056,Marrakech,Morocco,2021-01-27
+C00057,Customer 0057,Montreal,Canada,2021-11-25
+C00058,Customer 0058,Marseille,France,2022-10-24
+C00059,Customer 0059,Los Angeles,United States,2022-09-24
+C00060,Customer 0060,Austin,United States,2021-11-04
+C00061,Customer 0061,Chicago,United States,2021-10-07
+C00062,Customer 0062,Rotterdam,Netherlands,2022-08-23
+C00063,Customer 0063,Marrakech,Morocco,2021-09-29
+C00064,Customer 0064,Cologne,Germany,2021-05-17
+C00065,Customer 0065,Birmingham,United Kingdom,2022-01-08
+C00066,Customer 0066,Los Angeles,United States,2022-07-12
+C00067,Customer 0067,Casablanca,Morocco,2021-06-07
+C00068,Customer 0068,Berlin,Germany,2021-08-07
+C00069,Customer 0069,Valencia,Spain,2022-04-23
+C00070,Customer 0070,Amsterdam,Netherlands,2021-03-06
+C00071,Customer 0071,Valencia,Spain,2022-09-25
+C00072,Customer 0072,Paris,France,2021-05-05
+C00073,Customer 0073,Munich,Germany,2022-05-03
+C00074,Customer 0074,Rabat,Morocco,2022-06-10
+C00075,Customer 0075,Toronto,Canada,2021-03-26
+C00076,Customer 0076,Valencia,Spain,2022-07-23
+C00077,Customer 0077,Casablanca,Morocco,2021-11-27
+C00078,Customer 0078,New York,United States,2022-10-09
+C00079,Customer 0079,Birmingham,United Kingdom,2022-12-17
+C00080,Customer 0080,Chicago,United States,2022-06-12
+C00081,Customer 0081,Rabat,Morocco,2022-01-17
+C00082,Customer 0082,Los Angeles,United States,2022-09-30
+C00083,Customer 0083,Paris,France,2022-03-03
+C00084,Customer 0084,Toronto,Canada,2022-12-01
+C00085,Customer 0085,Edinburgh,United Kingdom,2022-03-25
+C00086,Customer 0086,Munich,Germany,2021-07-14
+C00087,Customer 0087, lyon ,France,2022-05-06
+C00088,Customer 0088,Cologne,Germany,2022-04-27
+C00089,Customer 0089,Rotterdam,Netherlands,2021-04-28
+C00090,Customer 0090,Rotterdam,Netherlands,2021-11-18
+C00091,Customer 0091,Calgary,Canada,2021-01-14
+C00092,Customer 0092,Montreal,Canada,2022-08-04
+C00093,Customer 0093,Munich,Germany,2021-03-28
+C00094,Customer 0094,Seattle,United States,2022-03-17
+C00095,Customer 0095,Paris,France,2021-12-12
+C00096,Customer 0096,New York,United States,2021-07-16
+C00097,Customer 0097,Montreal,canada,2021-08-03
+C00098,Customer 0098,Utrecht,Netherlands,2022-05-02
+C00099,Customer 0099,Rabat,Morocco,
+C00100,Customer 0100,Los Angeles,United States,2021-08-20
+C00101,Customer 0101,Hamburg,Germany,2022-11-17
+C00102,Customer 0102,Berlin,Germany,2022-02-04
+C00103,Customer 0103,New York,United States,2021-09-20
+C00104,Customer 0104,Barcelona,Spain,2021-08-21
+C00105,Customer 0105,Toronto,Canada,2022-05-28
+C00106,Customer 0106,Calgary,Canada,2021-11-02
+C00107,Customer 0107,Lyon,France,2021-06-26
+C00108,Customer 0108,Los Angeles,United States,2022-09-11
+C00109,Customer 0109,Austin,United States,2021-09-30
+C00110,Customer 0110,Austin,United States,2021-11-24
+C00111,Customer 0111,Rotterdam,Netherlands,2022-05-29
+C00112,Customer 0112,Hamburg,Germany,2021-10-13
+C00113,Customer 0113,Munich,Germany,2021-07-01
+C00114,Customer 0114,Austin,United States,2022-07-04
+C00115,Customer 0115,Casablanca,Morocco,2021-06-14
+C00116,Customer 0116,Berlin,Germany,2021-01-05
+C00117,Customer 0117,Chicago,United States,2022-05-29
+C00118,Customer 0118,Berlin,Germany,2022-04-23
+C00119,Customer 0119,Seattle,United States,2022-10-13
+C00120,Customer 0120,Marseille,France,2021-02-17
+C00121,Customer 0121,Manchester,United Kingdom,2021-11-03
+C00122,Customer 0122,Lyon,France,2021-06-20
+C00123,Customer 0123,Seville,Spain,2021-10-06
+C00124,Customer 0124,Berlin,Germany,2022-09-21
+C00125,Customer 0125,Munich,Germany,2021-05-28
+C00126,Customer 0126,Birmingham,United Kingdom,2021-06-15
+C00127,Customer 0127,London,United Kingdom,2022-09-07
+C00128,Customer 0128,Barcelona,Spain,2021-04-28
+C00129,Customer 0129,Toulouse,France,2022-11-18
+C00130,Customer 0130,Barcelona,Spain,2021-04-28
+C00131,Customer 0131,Munich,Germany,2021-08-10
+C00132,Customer 0132,Tangier,Morocco,2021-07-28
+C00133,Customer 0133,Manchester,United Kingdom,2021-03-17
+C00134,Customer 0134,Cologne,Germany,2022-03-02
+C00135,Customer 0135,Birmingham,United Kingdom,2022-08-26
+C00136,Customer 0136,Valencia,Spain,2022-04-21
+C00137,Customer 0137,Los Angeles,United States,2021-10-28
+C00138,Customer 0138,Valencia,Spain,2021-01-10
+C00139,Customer 0139,Hamburg,Germany,2022-02-02
+C00140,Customer 0140,Hamburg,Germany,2021-10-11
+C00141,Customer 0141,Berlin,Germany,2021-03-08
+C00142,Customer 0142,Los Angeles,United States,2022-03-04
+C00143,Customer 0143,Calgary,Canada,2021-02-19
+C00144,Customer 0144,Chicago,United States,2021-04-27
+C00145,Customer 0145,Munich,Germany,2022-02-30
+C00146,Customer 0146,Birmingham, United Kingdom ,2022-02-07
+C00147,Customer 0147,Vancouver,Canada,2021-01-14
+C00148,Customer 0148,New York,United States,2022-12-04
+C00149,Customer 0149,Lyon,France,2022-02-03
+C00150,Customer 0150,Berlin,Germany,2022-09-29
+C00151,Customer 0151,Rotterdam,Netherlands,2022-02-19
+C00152,Customer 0152,Rabat,Morocco,2022-12-04
+C00153,Customer 0153,Tangier,Morocco,2022-04-25
+C00154,Customer 0154,Austin,United States,2022-10-27
+C00155,Customer 0155,Tangier,Morocco,2021-04-07
+C00156,Customer 0156,Manchester,United Kingdom,2022-08-25
+C00157,Customer 0157,Edinburgh,United Kingdom,2022-12-23
+C00158,Customer 0158,Los Angeles,United States,2022-09-22
+C00159,Customer 0159,Chicago,United States,2022-03-25
+C00160,Customer 0160,Seattle,United States,2022-05-05
+C00161,Customer 0161,Los Angeles,United States,2021-11-17
+C00162,Customer 0162,Toronto,Canada,2022-06-18
+C00163,Customer 0163,Montreal,Canada,2022-08-02
+C00164,Customer 0164,Vancouver,Canada,2021-06-12
+C00165,Customer 0165,Valencia,Spain,2022-09-15
+C00166,Customer 0166,Madrid,Spain,2021-02-01
+C00167,Customer 0167,Birmingham,United Kingdom,2021-06-08
+C00168,Customer 0168,Birmingham,United Kingdom,2021-02-21
+C00169,Customer 0169,Austin,United States,2022-08-08
+C00170,Customer 0170,Los Angeles,United States,2022-08-25
+C00171,Customer 0171,Manchester,United Kingdom,2021-03-19
+C00172,Customer 0172,Madrid,Spain,31/13/2022
+C00173,Customer 0173,Montreal,Canada,2022-09-25
+C00174,Customer 0174,Marseille,France,2021-01-18
+C00175,Customer 0175,Rabat,Morocco,2021-01-23
+C00176,Customer 0176,New York,United States,2022-07-11
+C00177,Customer 0177,Seattle,United States,2021-05-15
+C00178,Customer 0178,New York,United States,2022-09-05
+C00179,Customer 0179,New York,United States,2021-06-03
+C00180,Customer 0180,Paris,France,2022-04-23
+C00181,Customer 0181,Chicago,United States,2021-07-12
+C00182,Customer 0182,Edinburgh,United Kingdom,2021-05-01
+C00183,Customer 0183,London,United Kingdom,2022-01-03
+C00184,Customer 0184,Montreal,Canada,2022-07-15
+C00185,Customer 0185,Birmingham,United Kingdom,2021-11-18
+C00186,Customer 0186,Birmingham,United Kingdom,2021-06-29
+C00187,Customer 0187,New York,United States,2022-06-06
+C00188,Customer 0188,Los Angeles,United States,2021-04-01
+C00189,Customer 0189,Vancouver,Canada,2022-01-08
+C00190,Customer 0190,Amsterdam,Netherlands,2022-09-22
+C00191,Customer 0191,Munich,Germany,2021-09-16
+C00192,Customer 0192,Madrid,Spain,2022-01-28
+C00193,Customer 0193,Rabat,morocco,2021-10-24
+C00194,Customer 0194,Hamburg,Germany,2022-06-04
+C00195,Customer 0195,Manchester,United Kingdom,2022-03-03
+C00196,Customer 0196,Calgary,Canada,2021-09-13
+C00197,Customer 0197,Toulouse,France,2022-08-05
+C00198,Customer 0198,Paris,France,2022-01-01
+C00199,Customer 0199,Toronto,Canada,2022-12-15
+C00200,Customer 0200,Vancouver,Canada,2022-06-19
+C00201,Customer 0201,London,United Kingdom,2021-08-01
+C00202,Customer 0202,Vancouver,Canada,2022-07-31
+C00203,Customer 0203,Rabat,Morocco,2022-05-31
+C00204,Customer 0204,Montreal,Canada,2022-11-21
+C00205,Customer 0205,Seattle,United States,2021-06-20
+C00206,Customer 0206,Casablanca,Morocco,2022-04-26
+C00207,Customer 0207,Casablanca,Morocco,2022-06-10
+C00208,Customer 0208,Birmingham,United Kingdom,2021-01-28
+C00209,Customer 0209,Marseille,France,2022-02-16
+C00210,Customer 0210,Munich,Germany,2021-06-15
+C00211,Customer 0211,Montreal,Canada,2021-05-22
+C00212,Customer 0212,Utrecht,Netherlands,2022-01-23
+C00213,Customer 0213,New York,United States,2021-04-14
+C00214,Customer 0214,Marseille,France,2022-01-16
+C00215,Customer 0215,Marrakech,Morocco,2022-09-19
+C00216,Customer 0216,Seville,Spain,2022-02-15
+C00217,Customer 0217,Vancouver,Canada,2022-02-23
+C00218,Customer 0218,Lyon,France,2022-11-17
+C00219,Customer 0219,Utrecht,Netherlands,2022-10-13
+C00220,Customer 0220,Madrid,spain,2022-06-20
+C00221,Customer 0221,London,United Kingdom,2022-07-19
+C00222,Customer 0222,Los Angeles,United States,2022-01-05
+C00223,Customer 0223,New York,United States,2022-01-18
+C00224,Customer 0224,Seattle,United States,2022-07-02
+C00225,Customer 0225,Valencia,Spain,not_a_date
+C00226,Customer 0226,Rabat,Morocco,2022-07-15
+C00227,Customer 0227,Vancouver,Canada,2022-06-30
+C00228,Customer 0228,Barcelona,Spain,2022-09-08
+C00229,Customer 0229,New York,United States,2022-06-21
+C00230,Customer 0230,Marseille,France,2021-01-10
+C00231,Customer 0231,Valencia,Spain,2022-01-04
+C00232,Customer 0232,Los Angeles,United States,2021-12-13
+C00233,Customer 0233,Birmingham,United Kingdom,2022-08-02
+C00234,Customer 0234,Austin,United States,2021-07-22
+C00235,Customer 0235,Rabat,Morocco,2022-11-30
+C00236,Customer 0236,Marseille,France,2022-04-24
+C00237,Customer 0237,Montreal,Canada,2022-04-28
+C00238,Customer 0238,Calgary,Canada,2021-07-23
+C00239,Customer 0239,Marrakech,Morocco,2022-06-02
+C00240,Customer 0240,Toulouse,France,2021-09-19
+C00241,Customer 0241,Amsterdam,Netherlands,2022-05-15
+C00242,Customer 0242,Los Angeles,United States,2022-12-16
+C00243,Customer 0243,Rabat,Morocco,2021-01-17
+C00244,Customer 0244,Tangier,Morocco,2021-03-05
+C00245,Customer 0245,Marrakech,Morocco,2022-02-04
+C00246,Customer 0246,Birmingham,united kingdom,2022-05-28
+C00247,Customer 0247,Utrecht,Netherlands,2021-12-21
+C00248,Customer 0248,Rabat,Morocco,2021-04-19
+C00249,Customer 0249,Lyon,France,2021-10-06
+C00250,Customer 0250,London,United Kingdom,2021-11-05
+C00251,Customer 0251,Austin,United States,2021-06-03
+C00252,Customer 0252,Cologne,Germany,2022-02-18
+C00253,Customer 0253,Marseille,France,2021-06-05
+C00254,Customer 0254,London,United Kingdom,2022-08-17
+C00255,Customer 0255,Lyon,France,2022-01-08
+C00256,Customer 0256,Cologne,Germany,2021-09-02
+C00257,Customer 0257,Austin,United States,2022-11-06
+C00258,Customer 0258,Seattle,United States,2021-08-22
+C00259,Customer 0259,Manchester,United Kingdom,2022-08-11
+C00260,Customer 0260,Munich,Germany,2022-10-02
+C00261,Customer 0261,Toronto,Canada,2022-07-16
+C00262,Customer 0262,Chicago,United States,2022-01-03
+C00263,Customer 0263,Munich,Germany,2022-04-03
+C00264,Customer 0264,Marrakech,Morocco,2022-11-08
+C00265,Customer 0265,Edinburgh,United Kingdom,2022-10-25
+C00266,Customer 0266,Eindhoven,Netherlands,2021-02-12
+C00267,Customer 0267,Austin,United States,2021-03-05
+C00268,Customer 0268,Amsterdam,Netherlands,2022-09-03
+C00269,Customer 0269,Amsterdam,Netherlands,2022-03-04
+C00270,Customer 0270,Marseille,France,2021-10-01
+C00271,Customer 0271,Utrecht,Netherlands,2021-01-23
+C00272,Customer 0272,Marrakech,Morocco,2021-02-06
+C00273,Customer 0273,Marrakech,Morocco,2021-06-06
+C00274,Customer 0274,New York,United States,2022-09-26
+C00275,Customer 0275,Valencia,Spain,2021-08-11
+C00276,Customer 0276,Paris,France,2021-04-09
+C00277,Customer 0277,Birmingham,United Kingdom,2021-11-21
+C00278,Customer 0278,Seattle,United States,2022-08-07
+C00279,Customer 0279,Barcelona,Spain,2022-09-28
+C00280,Customer 0280,Casablanca,Morocco,2021-07-24
+C00281,Customer 0281,Chicago,United States,2021-09-01
+C00282,Customer 0282,Vancouver,Canada,2022-09-01
+C00283,Customer 0283,Paris,France,2022-10-12
+C00284,Customer 0284,Calgary,Canada,2022-09-24
+C00285,Customer 0285,Rotterdam,Netherlands,2021-10-29
+C00286,Customer 0286,New York,United States,2021-08-10
+C00287,Customer 0287,Chicago,United States,2022-01-12
+C00288,Customer 0288,Madrid,Spain,2022-07-20
+C00289,Customer 0289,Toulouse,France,2022-03-15
+C00290,Customer 0290,Austin,United States,2021-04-29
+C00291,Customer 0291,Casablanca,Morocco,2022-01-03
+C00292,Customer 0292,London,United Kingdom,2021-11-04
+C00293,Customer 0293,Madrid,Spain,2021-11-08
+C00294,Customer 0294,Austin,United States,2022-04-29
+C00295,Customer 0295,Marseille,France,2022-11-17
+C00296,Customer 0296,Los Angeles,United States,2022-10-17
+C00297,Customer 0297,Los Angeles,United States,2021-02-16
+C00298,Customer 0298,Edinburgh,United Kingdom,2022-03-01
+C00299,Customer 0299,Casablanca,Morocco,2022-08-10
+C00300,Customer 0300,Hamburg,Germany,2021-09-19
+C00301,Customer 0301,Montreal,Canada,2021-02-07
+C00302,Customer 0302,Marseille,France,2022-06-02
+C00303,Customer 0303,Montreal,Canada,2022-03-24
+C00304,Customer 0304,Marrakech,Morocco,2022-02-11
+C00305,Customer 0305,Seattle,United States,2021-06-15
+C00306,Customer 0306,Calgary,Canada,2022-11-19
+C00307,Customer 0307, marrakech ,Morocco,2021-06-11
+C00308,Customer 0308,Eindhoven,Netherlands,2022-12-20
+C00309,Customer 0309,Los Angeles,United States,2022-10-17
+C00310,Customer 0310,Madrid,Spain,2022-01-13
+C00311,Customer 0311,Toulouse,France,2022-12-28
+C00312,Customer 0312,Birmingham,United Kingdom,2021-08-21
+C00313,Customer 0313,Manchester,United Kingdom,2022-07-05
+C00314,Customer 0314,Marseille,France,2022-03-11
+C00315,Customer 0315,Los Angeles,United States,2022-07-13
+C00316,Customer 0316,Birmingham,United Kingdom,2022-05-20
+C00317,Customer 0317,Los Angeles,United States,2021-04-23
+C00318,Customer 0318,Austin,United States,2022-04-07
+C00319,Customer 0319,Amsterdam,Netherlands,2022-02-27
+C00320,Customer 0320,Toulouse,France,2022-05-20
+C00321,Customer 0321,Austin,United States,2022-06-27
+C00322,Customer 0322,Edinburgh,United Kingdom,2021-08-04
+C00323,Customer 0323,Los Angeles,United States,2022-08-04
+C00324,Customer 0324,Los Angeles,United States,2021-08-31
+C00325,Customer 0325,Toulouse,France,2021-05-20
+C00326,Customer 0326,Marrakech,Morocco,2022-05-20
+C00327,Customer 0327,Madrid,Spain,2022-10-26
+C00328,Customer 0328,Manchester,United Kingdom,2022-01-16
+C00329,Customer 0329,Cologne,Germany,2022-11-22
+C00330,Customer 0330,,United States,2021-01-02
+C00331,Customer 0331,Seville,Spain,2021-09-06
+C00332,Customer 0332,Rabat,Morocco,2022-06-27
+C00333,Customer 0333,Manchester,United Kingdom,2022-11-22
+C00334,Customer 0334,Rabat,Morocco,2022-02-23
+C00335,Customer 0335,Munich,Germany,2021-04-04
+C00336,Customer 0336,Casablanca,Morocco,2021-04-27
+C00337,Customer 0337,Munich,Germany,2022-07-03
+C00338,Customer 0338,Los Angeles,United States,2022-04-26
+C00339,Customer 0339,Casablanca,Morocco,2022-11-25
+C00340,Customer 0340,Amsterdam,Netherlands,2022-07-01
+C00341,Customer 0341,Manchester,United Kingdom,2022-05-03
+C00342,Customer 0342,Marseille,France,2022-05-22
+C00343,Customer 0343,Amsterdam,Netherlands,2021-12-21
+C00344,Customer 0344,Vancouver,Canada,2021-08-02
+C00345,Customer 0345,Toronto,Canada,2021-06-15
+C00346,Customer 0346,Austin,United States,2021-08-14
+C00347,Customer 0347,Calgary,Canada,2022-01-24
+C00348,Customer 0348,Birmingham,United Kingdom,2021-02-11
+C00349,Customer 0349,Cologne,Germany,2021-01-08
+C00350,Customer 0350,Marseille,France,2021-02-10
+C00351,Customer 0351,Rabat,Morocco,2022-03-25
+C00352,Customer 0352,Amsterdam,Netherlands,2022-03-31
+C00353,Customer 0353,Manchester,United Kingdom,2022-03-11
+C00354,Customer 0354,Seattle,United States,2022-04-16
+C00355,Customer 0355,Utrecht,Netherlands,2021-01-27
+C00356,Customer 0356,Vancouver,Canada,2022-01-01
+C00357,Customer 0357,Paris, FRANCE ,2022-12-13
+C00358,Customer 0358,Tangier,Morocco,2022-05-28
+C00359,Customer 0359,Tangier,Morocco,2021-02-03
+C00360,Customer 0360,Berlin,Germany,2021-08-01
+C00361,Customer 0361,London,United Kingdom,2022-10-09
+C00362,Customer 0362,Montreal,Canada,2022-07-13
+C00363,Customer 0363,Los Angeles,United States,2021-10-21
+C00364,Customer 0364,Hamburg,Germany,2021-06-13
+C00365,Customer 0365,Rabat,Morocco,2021-08-18
+C00366,Customer 0366,Berlin,Germany,2022-07-09
+C00367,Customer 0367,Manchester,United Kingdom,2022-07-12
+C00368,Customer 0368,Berlin,Germany,2021-11-03
+C00369,Customer 0369,London,United Kingdom,2021-12-24
+C00370,Customer 0370,,Germany,2022-11-15
+C00371,Customer 0371,Paris,France,2022-12-12
+C00372,Customer 0372,Los Angeles,United States,2022-05-26
+C00373,Customer 0373,Montreal,Canada,2022-05-06
+C00374,Customer 0374,New York,United States,2022-12-06
+C00375,Customer 0375,Eindhoven,Netherlands,2022-02-09
+C00376,Customer 0376,Calgary,Canada,2021-04-22
+C00377,Customer 0377,Hamburg,Germany,2022-09-18
+C00378,Customer 0378,Munich,Germany,2022-09-19
+C00379,Customer 0379,Los Angeles,United States,2022-06-18
+C00380,Customer 0380,Paris,France,2022-03-15
+C00381,Customer 0381,Vancouver,Canada,2021-05-21
+C00382,Customer 0382,Marseille,France,2022-09-25
+C00383,Customer 0383,Austin,United States,2022-01-22
+C00384,Customer 0384,Cologne,Germany,2021-09-30
+C00385,Customer 0385,Rabat,Morocco,2022-07-20
+C00386,Customer 0386,Madrid,Spain,2021-09-17
+ c00387 ,Customer 0387,Vancouver,Canada,2022-03-23
+C00388,Customer 0388,Lyon,France,2022-06-23
+C00389,Customer 0389,Seattle,United States,2022-03-22
+C00390,Customer 0390,Toulouse,France,2021-06-23
+C00391,Customer 0391,New York,United States,2022-08-12
+C00392,Customer 0392,New York,United States,2022-05-22
+C00393,Customer 0393,London,United Kingdom,2021-03-26
+C00394,Customer 0394,Toulouse,France,2021-09-24
+C00395,Customer 0395,Barcelona,Spain,2022-09-07
+C00396,Customer 0396,Chicago,United States,2022-01-02
+C00397,Customer 0397,Calgary,Canada,2021-01-05
+C00398,Customer 0398,Lyon,France,2022-01-11
+C00399,Customer 0399,Seattle,United States,2022-07-06
+C00400,Customer 0400,Manchester,United Kingdom,2021-09-01
+C00401,Customer 0401,Los Angeles,United States,2021-04-20
+C00402,Customer 0402,Birmingham,United Kingdom,2022-10-09
+C00403,Customer 0403,London,United Kingdom,2022-07-22
+C00404,Customer 0404,Munich,Germany,2021-03-10
+C00405,Customer 0405,Marrakech,Morocco,2022-12-02
+C00406,Customer 0406,Seville,Spain,2022-03-20
+C00407,Customer 0407,Seville,Spain,2022-09-22
+C00408,Customer 0408,Birmingham,United Kingdom,2022-06-03
+C00409,Customer 0409,London,United Kingdom,2022-07-19
+C00410,Customer 0410, marseille ,France,2021-05-09
+C00411,Customer 0411,Chicago,United States,2021-03-17
+C00412,Customer 0412,Chicago,United States,2022-05-16
+C00413,Customer 0413,New York,United States,2021-12-08
+C00414,Customer 0414,Seattle,United States,2021-02-19
+C00415,Customer 0415,Los Angeles,United States,2022-04-17
+C00416,Customer 0416,Edinburgh,United Kingdom,2022-02-06
+C00417,Customer 0417,Casablanca,,2022-02-12
+C00418,Customer 0418,Hamburg,Germany,2021-09-10
+C00419,Customer 0419,Munich,Germany,2022-02-21
+C00420,Customer 0420,Seville,Spain,2021-10-11
+C00421,Customer 0421,Casablanca,Morocco,2021-07-30
+C00422,Customer 0422,Toulouse,France,2022-05-07
+C00423,Customer 0423,Cologne,Germany,2021-04-25
+C00424,Customer 0424,Casablanca,Morocco,2021-08-10
+C00425,Customer 0425,Manchester,United Kingdom,2021-11-22
+C00426,Customer 0426,Los Angeles,United States,2022-01-03
+C00427,Customer 0427,Edinburgh,United Kingdom,2022-05-18
+C00428,Customer 0428,London,United Kingdom,2021-11-19
+C00429,Customer 0429,New York,United States,2021-02-13
+C00430,Customer 0430,Paris,France,2022-06-16
+C00431,Customer 0431,Lyon,France,2021-04-20
+C00432,Customer 0432,Chicago,United States,2021-10-07
+C00433,Customer 0433,Edinburgh,United Kingdom,2021-10-26
+C00434,Customer 0434,Munich,Germany,2022-02-17
+C00435,Customer 0435,Calgary,Canada,2021-01-23
+C00436,Customer 0436,Austin,United States,2021-02-21
+C00437,Customer 0437,Hamburg,Germany,2021-04-29
+C00438,Customer 0438,Los Angeles,US,2021-07-12
+C00439,Customer 0439,Tangier,Morocco,2022-06-29
+C00440,Customer 0440,Rabat,Morocco,2021-03-10
+C00441,Customer 0441,Manchester,United Kingdom,2021-01-16
+C00442,Customer 0442,Berlin,Germany,2021-04-26
+C00443,Customer 0443,Los Angeles,United States,2022-07-03
+C00444,Customer 0444,Seville,Spain,2021-03-31
+C00445,Customer 0445,Madrid,Spain,2021-01-22
+C00446,Customer 0446,Lyon,France,2021-09-26
+C00447,Customer 0447,Birmingham,United Kingdom,2021-05-14
+C00448,Customer 0448,Seville,Spain,2021-01-08
+C00449,Customer 0449,New York,United States,2021-11-21
+C00450,Customer 0450,Seattle,United States,2021-05-15
+C00451,Customer 0451,Berlin,Germany,2022-10-02
+C00452,Customer 0452,Marseille,France,2022-03-17
+C00453,Customer 0453,Paris,France,2022-08-30
+C00454,Customer 0454,Marseille,France,2022-03-26
+C00455,Customer 0455,Austin,United States,2021-07-10
+C00456,Customer 0456,Lyon,France,2021-09-04
+C00457,Customer 0457,Austin,United States,2022-06-18
+C00458,Customer 0458,Manchester,United Kingdom,2022-02-03
+C00459,Customer 0459,Tangier,Morocco,2021-10-11
+C00460,Customer 0460,New York,United States,2022-01-18
+C00461,Customer 0461,Seville,Spain,2021-03-20
+C00462,Customer 0462,Seattle,United States,2021-07-25
+C00463,Customer 0463,Munich,Germany,2022-09-27
+C00464,Customer 0464,Cologne,Germany,2022-04-22
+C00465,Customer 0465,Lyon,France,2022-03-24
+C00466,Customer 0466,Barcelona,Spain,2022-06-19
+C00467,Customer 0467,Madrid,Spain,2021-03-14
+C00468,Customer 0468,Manchester,United Kingdom,2022-01-07
+C00469,Customer 0469,Cologne,Germany,2021-04-29
+C00470,Customer 0470,Los Angeles,United States,2021-05-01
+C00471,Customer 0471,Marrakech,Morocco,2022-11-18
+C00472,Customer 0472,Madrid,Spain,2022-04-24
+C00473,Customer 0473,Cologne,Germany,2022-01-25
+C00474,Customer 0474,Austin,United States,2022-05-28
+C00475,Customer 0475,Austin,United States,2021-02-27
+C00476,Customer 0476,Munich,Germany,2021-12-29
+C00477,Customer 0477,Utrecht,Netherlands,2021-05-19
+C00478,Customer 0478,London,United Kingdom,2021-02-26
+C00479,Customer 0479,Madrid,Spain,2021-10-16
+C00480,Customer 0480,Austin,United States,2021-08-28
+C00481,Customer 0481,Toulouse,France,2022-07-03
+C00482,Customer 0482,Los Angeles,United States,2021-05-07
+C00483,Customer 0483,Los Angeles,United States,2021-06-15
+C00484,Customer 0484,Casablanca,Morocco,2021-12-02
+C00485,Customer 0485,Chicago,United States,2021-05-25
+C00486,Customer 0486,Los Angeles,United States,2022-08-03
+C00487,Customer 0487,Seville,Spain,2022-08-31
+C00488,Customer 0488,Birmingham,United Kingdom,2022-02-10
+C00489,Customer 0489,Toulouse,France,2021-07-12
+C00490,Customer 0490,Munich,Germany,2022-07-21
+C00491,Customer 0491,Los Angeles,United States,2021-01-01
+C00492,Customer 0492,Edinburgh,United Kingdom,2021-09-01
+C00493,Customer 0493,Toronto,Canada,2022-01-06
+C00494,Customer 0494,Los Angeles,United States,2022-03-08
+C00495,Customer 0495,Marseille,France,2021-07-23
+C00496,Customer 0496,New York,United States,2021-04-25
+C00497,Customer 0497,Lyon,France,2022-05-25
+C00498,Customer 0498,Madrid,Spain,2021-02-14
+C00499,Customer 0499,Chicago,United States,2022-09-27
+C00500,Customer 0500,New York,United States,2021-02-26
+C00501,Customer 0501,Casablanca,Morocco,2022-12-02
+C00502,Customer 0502,London,United Kingdom,2022-02-04
+C00503,Customer 0503,Paris,France,2021-12-11
+C00504,Customer 0504,London,United Kingdom,2021-02-11
+C00505,Customer 0505,Edinburgh,United Kingdom,2021-09-18
+C00506,Customer 0506,Vancouver,Canada,2022-05-24
+C00507,Customer 0507,Birmingham,United Kingdom,2022-01-18
+C00508,Customer 0508,Chicago,United States,2021-04-29
+C00509,Customer 0509,Seattle,United States,2021-06-02
+C00510,Customer 0510,Seattle,United States,2022-06-22
+C00511,Customer 0511,Valencia,Spain,2022-08-02
+C00512,Customer 0512,Manchester,United Kingdom,2022-06-27
+C00513,Customer 0513,Toulouse,France,2021-10-31
+C00514,Customer 0514,Valencia,Spain,2022-12-21
+C00515,Customer 0515,Berlin,Germany,2022-06-29
+C00516,Customer 0516,Paris,France,2021-01-24
+C00517,Customer 0517,Austin,United States,2022-09-05
+C00518,Customer 0518,London,United Kingdom,2021-07-28
+C00519,Customer 0519,London,United Kingdom,2021-02-06
+C00520,Customer 0520,Manchester,United Kingdom,2021-10-06
+C00521,Customer 0521,New York,United States,2022-04-11
+C00522,Customer 0522,Casablanca,Morocco,2022-07-20
+C00523,Customer 0523,Barcelona,Spain,2022-10-13
+C00524,Customer 0524,Tangier,Morocco,2021-10-14
+C00525,Customer 0525,Valencia,Spain,2022-08-24
+C00526,Customer 0526,Berlin,Germany,2021-09-06
+C00527,Customer 0527,New York,United States,2021-05-05
+C00528,Customer 0528,Montreal,Canada,2022-12-17
+C00529,Customer 0529,Los Angeles,United States,2021-10-05
+C00530,Customer 0530,Berlin,Germany,2022-02-16
+C00531,Customer 0531,Calgary,Canada,2022-10-10
+C00532,Customer 0532,Seville,Spain,2022-02-10
+C00533,Customer 0533,Eindhoven,Netherlands,2021-01-21
+C00534,Customer 0534,Rabat,Morocco,2022-08-29
+C00535,Customer 0535,Seville,Spain,2022-06-26
+C00536,Customer 0536,Casablanca,Morocco,2021-09-20
+C00537,Customer 0537,Cologne,Germany,2021-08-01
+C00538,Customer 0538,Paris,France,2021-11-16
+C00539,Customer 0539,Lyon,France,2021-01-19
+C00540,Customer 0540,Lyon,France,2021-08-07
+C00541,Customer 0541,Lyon,France,2022-06-23
+C00542,Customer 0542,Hamburg,Germany,2021-09-14
+C00543,Customer 0543,Berlin,Germany,2022-11-30
+C00544,Customer 0544,Valencia,Spain,2022-10-21
+C00545,Customer 0545,Manchester,United Kingdom,2021-11-09
+C00546,Customer 0546,Austin,United States,2021-11-13
+C00547,Customer 0547,Birmingham,United Kingdom,2021-07-09
+C00548,Customer 0548,Paris,France,2022-02-20
+C00549,Customer 0549,Valencia,Spain,2021-03-05
+ c00550 ,Customer 0550,Marrakech,Morocco,2021-01-12
+C00551,Customer 0551,Austin,United States,2021-10-08
+C00552,Customer 0552,Rabat,Morocco,2022-03-03
+C00553,Customer 0553,Lyon,France,2022-10-26
+C00554,Customer 0554,Toronto,Canada,2021-09-23
+C00555,Customer 0555, marrakech ,Morocco,2022-10-23
+C00556,Customer 0556,Marrakech,Morocco,2022-06-23
+C00557,Customer 0557,Tangier,Morocco,2022-10-03
+C00558,Customer 0558,Casablanca,Morocco,2021-05-14
+C00559,Customer 0559,Austin,United States,2021-08-26
+C00560,Customer 0560,New York,United States,2021-05-20
+C00561,Customer 0561,Marseille,France,2022-03-21
+C00562,Customer 0562,Birmingham,United Kingdom,2022-04-19
+C00563,Customer 0563,Casablanca,Morocco,2021-09-11
+C00564,Customer 0564,Amsterdam,Netherlands,2021-09-09
+C00565,Customer 0565,Chicago,United States,2021-10-03
+C00566,Customer 0566,Barcelona,Spain,2021-05-20
+C00567,Customer 0567,Cologne,Germany,2021-07-15
+C00568,Customer 0568,Casablanca,Morocco,2022-03-07
+C00569,Customer 0569,Chicago,United States,2022-07-10
+C00570,Customer 0570,Los Angeles,United States,2021-02-10
+C00571,Customer 0571,Marrakech,Morocco,2021-05-31
+C00572,Customer 0572,Los Angeles,United States,2022-07-15
+C00573,Customer 0573,Paris,France,2022-09-27
+C00574,Customer 0574,Amsterdam,Netherlands,2022-09-29
+C00575,Customer 0575,New York,United States,2021-08-01
+C00576,Customer 0576,Vancouver,Canada,2022-07-13
+C00577,Customer 0577,Utrecht,Netherlands,2021-10-09
+C00578,Customer 0578,Los Angeles,United States,2021-08-19
+C00579,Customer 0579,Birmingham,United Kingdom,2022-07-04
+C00580,Customer 0580,Madrid,Spain,2021-04-06
+C00581,Customer 0581,Birmingham,United Kingdom,2022-01-15
+C00582,Customer 0582,Toulouse,France,2021-07-01
+C00583,Customer 0583,Edinburgh,United Kingdom,2021-04-04
+C00584,Customer 0584,Chicago,United States,2022-07-05
+C00585,Customer 0585,Austin,United States,2021-01-09
+C00586,Customer 0586,Montreal,Canada,2022-05-10
+C00587,Customer 0587,London,United Kingdom,2022-12-07
+C00588,Customer 0588,Lyon,France,2021-04-01
+C00589,Customer 0589,Marseille,France,2022-06-17
+C00590,Customer 0590,Manchester,United Kingdom,2021-09-25
+C00591,Customer 0591,Casablanca,Morocco,2022-09-27
+C00592,Customer 0592,Seattle,United States,2022-02-27
+C00593,Customer 0593,Hamburg,Germany,2021-04-02
+C00594,Customer 0594,Paris,France,2022-03-19
+C00595,Customer 0595,Amsterdam,Netherlands,2022-07-11
+C00596,Customer 0596,Seattle,United States,2022-03-04
+C00597,Customer 0597,Marrakech,Morocco,2021-05-25
+C00598,Customer 0598,Austin,United States,2022-08-25
+C00599,Customer 0599,Chicago,United States,2022-11-12
+C00600,Customer 0600,Vancouver,Canada,2022-08-23
+C00601,Customer 0601,Cologne,Germany,2021-11-18
+C00602,Customer 0602,Paris,France,2022-01-02
+C00603,Customer 0603,Seattle,United States,2021-07-30
+C00604,Customer 0604,Seville,Spain,2022-05-20
+C00605,Customer 0605,Marseille,France,2022-06-22
+C00606,Customer 0606,New York,United States,2022-11-01
+C00607,Customer 0607,Amsterdam,Netherlands,2021-08-21
+C00608,Customer 0608,Berlin,Germany,2022-01-23
+C00609,Customer 0609,New York,United States,2022-04-15
+C00610,Customer 0610,Calgary,Canada,2022-01-11
+C00611,Customer 0611,New York,United States,2021-04-09
+C00612,Customer 0612,Toulouse,France,2021-05-21
+C00613,Customer 0613,Vancouver,Canada,2022-05-31
+C00614,Customer 0614,Rabat,Morocco,2022-02-11
+C00615,Customer 0615,New York,United States,2022-01-22
+C00616,Customer 0616,Utrecht,Netherlands,2021-03-24
+C00617,Customer 0617,Hamburg,Germany,2022-12-06
+C00618,Customer 0618,London,United Kingdom,2021-09-21
+C00619,Customer 0619,Munich,Germany,2021-11-11
+C00620,Customer 0620,Barcelona,Spain,2022-03-02
+C00621,Customer 0621,London,United Kingdom,2021-11-15
+C00622,Customer 0622,Birmingham,United Kingdom,2022-07-14
+C00623,Customer 0623,Madrid,Spain,2021-09-23
+C00624,Customer 0624,Birmingham,United Kingdom,2022-05-01
+C00625,Customer 0625,Seville,Spain,2022-04-10
+C00626,Customer 0626,Seattle,United States,2021-11-24
+C00627,Customer 0627,Eindhoven,Netherlands,2021-12-15
+C00628,Customer 0628,Eindhoven,Netherlands,2021-11-29
+C00629,Customer 0629,Chicago,United States,2022-05-02
+C00630,Customer 0630,Edinburgh,United Kingdom,2021-04-09
+C00631,Customer 0631,Munich,Germany,2021-12-22
+C00632,Customer 0632,Tangier,Morocco,2021-07-09
+C00633,Customer 0633,New York,United States,2021-05-06
+C00634,Customer 0634,Munich,Germany,2021-02-02
+C00635,Customer 0635,Toronto,Canada,2022-04-15
+C00636,Customer 0636,Edinburgh,United Kingdom,2022-08-29
+C00637,Customer 0637,Rotterdam,Netherlands,2021-05-23
+C00638,Customer 0638,Austin,United States,2022-09-06
+C00639,Customer 0639,Vancouver,Canada,2021-02-25
+C00640,Customer 0640,Tangier,Morocco,2021-12-30
+C00641,Customer 0641,Rotterdam,Netherlands,2022-02-15
+C00642,Customer 0642,Chicago,United States,2021-11-25
+C00643,Customer 0643,Birmingham,United Kingdom,2021-04-17
+C00644,Customer 0644,Toulouse,France,2021-09-10
+C00645,Customer 0645,Rotterdam,Netherlands,2022-12-10
+C00646,Customer 0646,Calgary,Canada,2022-03-10
+C00647,Customer 0647,New York,United States,2021-07-25
+C00648,Customer 0648,Marseille,France,2022-09-06
+C00649,Customer 0649,Los Angeles,United States,2022-11-24
+C00650,Customer 0650, seattle ,United States,2022-10-15
+C00651,Customer 0651,Barcelona,Spain,2021-05-18
+C00652,Customer 0652,Paris,France,2021-03-15
+C00653,Customer 0653,Chicago,United States,2022-06-29
+C00654,Customer 0654,Barcelona,Spain,2021-11-15
+C00655,Customer 0655,London,United Kingdom,2021-10-11
+C00656,Customer 0656,New York,United States,2021-12-30
+C00657,Customer 0657,Hamburg,Germany,2021-11-19
+C00658,Customer 0658,Hamburg,Germany,2021-12-15
+C00659,Customer 0659,Calgary,Canada,2021-03-04
+C00660,Customer 0660,Seattle,United States,2021-01-09
+C00661,Customer 0661,London,United Kingdom,2022-10-31
+C00662,Customer 0662, los angeles ,United States,2022-10-04
+C00663,Customer 0663,Munich,Germany,2021-08-25
+C00664,Customer 0664,Munich,Germany,2022-07-28
+C00665,Customer 0665,Austin,United States,2021-04-05
+C00666,Customer 0666,Manchester,United Kingdom,2021-03-21
+C00667,Customer 0667,Vancouver,Canada,2022-09-23
+C00668,Customer 0668,Barcelona,Spain,2022-11-18
+C00669,Customer 0669,Montreal,Canada,2021-11-27
+C00670,Customer 0670,Seattle,United States,2021-09-17
+C00671,Customer 0671,Manchester,United Kingdom,2021-05-03
+C00672,Customer 0672,Montreal,Canada,2021-03-03
+C00673,Customer 0673,Toulouse,France,2022-03-13
+C00674,Customer 0674,Chicago,United States,2022-04-13
+C00675,Customer 0675,Chicago,United States,2021-07-06
+C00676,Customer 0676,Rabat,Morocco,2022-04-15
+C00677,Customer 0677,Vancouver,Canada,2021-07-03
+C00678,Customer 0678,Montreal,Canada,2021-02-28
+C00679,Customer 0679,,Canada,2021-01-06
+C00680,Customer 0680,Manchester,United Kingdom,2021-04-16
+C00681,Customer 0681,New York,United States,2021-07-29
+C00682,Customer 0682,Seattle,United States,2022-12-02
+C00683,Customer 0683,Casablanca,Morocco,2021-09-26
+C00684,Customer 0684,Amsterdam,Netherlands,2021-01-17
+C00685,Customer 0685,Marrakech,Morocco,2021-02-24
+C00686,Customer 0686,Toronto,Canada,2021-09-28
+C00687,Customer 0687,Seattle,United States,2022-01-18
+C00688,Customer 0688,Tangier,Morocco,2021-09-17
+C00689,Customer 0689,Toronto,Canada,2022-02-10
+C00690,Customer 0690,Toulouse,France,2021-05-03
+C00691,Customer 0691,London,United Kingdom,2022-04-23
+C00692,Customer 0692,Seville,Spain,2022-11-17
+C00693,Customer 0693,Toulouse,France,2022-06-10
+C00694,Customer 0694,London,United Kingdom,2022-10-11
+C00695,Customer 0695,New York,United States,2021-10-01
+C00696,Customer 0696,Toulouse,France,2021-04-27
+C00697,Customer 0697,Lyon,France,2022-06-18
+C00698,Customer 0698,Munich,germany,2022-11-09
+C00699,Customer 0699,Casablanca,Morocco,2022-11-30
+C00700,Customer 0700,Los Angeles,United States,2021-03-14
+C00701,Customer 0701,Munich,Germany,2022-12-22
+C00702,Customer 0702,Manchester,United Kingdom,2021-10-16
+C00703,Customer 0703,Munich,Germany,2022-03-06
+C00704,Customer 0704,Casablanca,,2022-09-12
+C00705,Customer 0705,Barcelona,Spain,2022-04-03
+C00706,Customer 0706,Seville,Spain,2022-03-15
+C00707,Customer 0707,Rabat,Morocco,2021-08-29
+C00708,Customer 0708,Edinburgh,United Kingdom,2022-12-16
+C00709,Customer 0709,Berlin,Germany,2022-03-23
+C00710,Customer 0710,Seattle,United States,2022-12-19
+C00711,Customer 0711,Berlin,Germany,2021-08-03
+C00712,Customer 0712,Seville,Spain,2022-08-09
+C00713,Customer 0713,London,United Kingdom,2022-05-06
+C00714,Customer 0714,Montreal,Canada,2021-05-14
+C00715,Customer 0715,Paris,France,2022-03-13
+C00716,Customer 0716,Hamburg,Germany,2022-10-02
+C00717,Customer 0717,Rabat,Morocco,2022-11-08
+C00718,Customer 0718,Montreal,Canada,2022-05-24
+C00719,Customer 0719,Casablanca,Morocco,2021-12-17
+C00720,Customer 0720,Marseille,France,2021-05-06
+C00721,Customer 0721,Birmingham,United Kingdom,2022-08-03
+C00722,Customer 0722,Edinburgh,United Kingdom,2022-10-15
+C00723,Customer 0723,Marseille,France,2022-07-21
+C00724,Customer 0724,Calgary,Canada,2021-05-22
+C00725,Customer 0725,Los Angeles,United States,2021-03-25
+C00726,Customer 0726,Manchester,United Kingdom,2022-07-17
+C00727,Customer 0727,Austin,United States,2021-06-09
+C00728,Customer 0728,Rabat,Morocco,2022-05-05
+C00729,Customer 0729,Manchester,United Kingdom,2022-02-02
+C00730,Customer 0730,Rotterdam,Netherlands,2021-09-06
+C00731,Customer 0731,Calgary,Canada,2022-08-07
+C00732,Customer 0732,Los Angeles,United States,2021-01-06
+C00733,Customer 0733,Montreal,Canada,2021-05-31
+C00734,Customer 0734,Los Angeles,United States,2022-04-27
+C00735,Customer 0735,Seattle,United States,2021-01-13
+C00736,Customer 0736,Chicago,United States,2022-09-15
+C00737,Customer 0737,Toulouse,France,2022-04-04
+C00738,Customer 0738,Amsterdam,Netherlands,2021-05-17
+C00739,Customer 0739,Lyon,France,2022-07-02
+C00740,Customer 0740,Vancouver,Canada,2022-10-11
+C00741,Customer 0741,New York,United States,2022-10-26
+C00742,Customer 0742,Hamburg,Germany,2021-03-17
+C00743,Customer 0743,Barcelona,Spain,2021-03-28
+C00744,Customer 0744,Eindhoven,Netherlands,2021-06-18
+C00745,Customer 0745,New York,United States,2022-12-12
+C00746,Customer 0746,Amsterdam,Netherlands,2022-12-24
+C00747,Customer 0747,Austin,United States,2021-12-21
+C00748,Customer 0748,Utrecht,Netherlands,2022-09-17
+C00749,Customer 0749,Berlin,Germany,2021-04-27
+C00750,Customer 0750,New York,United States,2021-03-31
+C00751,Customer 0751,Austin,United States,2021-05-02
+C00752,Customer 0752, manchester ,United Kingdom,2021-05-18
+C00753,Customer 0753,Birmingham,United Kingdom,2021-07-03
+C00754,Customer 0754,New York,United States,2021-07-08
+C00755,Customer 0755,Edinburgh,United Kingdom,2022-09-01
+C00756,Customer 0756,Tangier,Morocco,2022-08-31
+C00757,Customer 0757,Valencia,Spain,2021-02-07
+C00758,Customer 0758,New York,United States,2021-11-13
+C00759,Customer 0759,Montreal,Canada,2021-01-22
+C00760,Customer 0760,Rotterdam,Netherlands,2022-08-02
+C00761,Customer 0761,Chicago,United States,2022-06-09
+C00762,Customer 0762,Valencia,Spain,2022-03-18
+C00763,Customer 0763,Lyon,France,2022-10-05
+C00764,Customer 0764,Casablanca,Morocco,2021-05-31
+C00765,Customer 0765,Toronto,Canada,2021-02-15
+C00766,Customer 0766,Edinburgh,United Kingdom,2021-05-13
+C00767,Customer 0767,Seville,Spain,2021-05-31
+C00768,Customer 0768,Cologne,Germany,2021-04-21
+C00769,Customer 0769,Rabat,Morocco,2021-02-21
+C00770,Customer 0770,Edinburgh,United Kingdom,2021-05-04
+C00771,Customer 0771,Toulouse,France,2022-06-02
+C00772,Customer 0772,Seville,Spain,2022-06-07
+C00773,Customer 0773,London,United Kingdom,2022-12-26
+C00774,Customer 0774,Calgary,Canada,2021-12-07
+C00775,Customer 0775,New York,United States,2021-03-31
+C00776,Customer 0776,Casablanca,Morocco,2021-04-22
+C00777,Customer 0777,Seattle,United States,2021-04-16
+C00778,Customer 0778,Toulouse,France,2022-10-15
+C00779,Customer 0779,Tangier,Morocco,2022-09-18
+C00780,Customer 0780,Austin,United States,2022-05-26
+C00781,Customer 0781,Calgary,Canada,2021-04-05
+C00782,Customer 0782,New York,United States,2021-11-21
+C00783,Customer 0783,Seville,Spain,2022-11-14
+C00784,Customer 0784,Birmingham,United Kingdom,2022-07-14
+C00785,Customer 0785,Tangier,Morocco,2021-01-26
+C00786,Customer 0786,Toronto,Canada,2022-10-18
+C00787,Customer 0787,Hamburg,Germany,2021-09-07
+C00788,Customer 0788,Marseille,France,2021-03-06
+C00789,Customer 0789,New York,United States,2021-10-03
+C00790,Customer 0790,Barcelona,Spain,2021-01-25
+C00791,Customer 0791,Paris,France,2021-09-20
+C00792,Customer 0792,Lyon,France,2021-11-21
+C00793,Customer 0793,Toronto,Canada,2022-07-30
+C00794,Customer 0794,Rabat,Morocco,2021-05-30
+C00795,Customer 0795,Los Angeles,United States,2021-11-07
+C00796,Customer 0796,Marseille,France,2021-03-13
+C00797,Customer 0797,Casablanca,Morocco,2021-11-17
+C00798,Customer 0798,Seattle,United States,2021-11-14
+C00799,Customer 0799, marseille ,France,2021-02-25
+C00800,Customer 0800,Valencia,Spain,2021-07-06
+C00801,Customer 0801, manchester ,United Kingdom,2021-08-31
+ c00802 ,Customer 0802,Casablanca,Morocco,2021-12-02
+C00803,Customer 0803,Marrakech,Morocco,2021-04-02
+C00804,Customer 0804,Seattle,United States,2022-08-15
+C00805,Customer 0805,Marrakech,Morocco,2021-11-27
+C00806,Customer 0806,Eindhoven,Netherlands,2022-02-04
+C00807,Customer 0807,London,United Kingdom,2022-10-27
+C00808,Customer 0808,London,United Kingdom,2022-05-25
+C00809,Customer 0809,Los Angeles,United States,2022-01-09
+C00810,Customer 0810,Montreal,Canada,2022-04-07
+C00811,Customer 0811,Calgary,Canada,2021-12-10
+C00812,Customer 0812,London,United Kingdom,2021-01-13
+C00813,Customer 0813,Seattle,United States,2022-09-26
+C00814,Customer 0814,New York,United States,2021-03-18
+C00815,Customer 0815,Tangier,Morocco,2022-10-04
+C00816,Customer 0816,New York,United States,2021-01-24
+C00817,Customer 0817,Amsterdam,Netherlands,2021-07-05
+C00818,Customer 0818,Austin,United States,2021-06-09
+C00819,Customer 0819,Los Angeles,United States,2022-06-30
+C00820,Customer 0820,London,United Kingdom,2021-09-29
+C00821,Customer 0821,London,United Kingdom,2022-11-01
+C00822,Customer 0822,Calgary,Canada,2022-03-17
+C00823,Customer 0823,Manchester,United Kingdom,2022-12-23
+C00824,Customer 0824,Seattle,United States,2022-01-16
+C00825,Customer 0825,Manchester,United Kingdom,2022-04-19
+C00826,Customer 0826,Calgary,Canada,2021-02-22
+C00827,Customer 0827,Rabat,Morocco,2022-10-09
+C00828,Customer 0828,Seattle,United States,2021-05-05
+C00829,Customer 0829,Toronto,Canada,2021-10-20
+C00830,Customer 0830,,United Kingdom,2022-11-16
+C00831,Customer 0831,Hamburg,Germany,2022-12-24
+C00832,Customer 0832,Amsterdam,Netherlands,2021-03-07
+C00833,Customer 0833,Utrecht,Netherlands,2022-11-26
+C00834,Customer 0834,Edinburgh,United Kingdom,2021-11-03
+C00835,Customer 0835,London,United Kingdom,2022-02-28
+C00836,Customer 0836,Austin,United States,2021-10-08
+C00837,Customer 0837,Seville,Spain,2021-11-22
+C00838,Customer 0838,Toulouse,France,2021-12-06
+C00839,Customer 0839,Austin,United States,2022-04-27
+C00840,Customer 0840,Paris,France,2022-11-04
+C00841,Customer 0841,Manchester,United Kingdom,2022-05-28
+C00842,Customer 0842,Chicago,United States,2022-10-15
+C00843,Customer 0843,Chicago,United States,2021-11-22
+C00844,Customer 0844,Montreal,Canada,2022-04-25
+C00845,Customer 0845,Tangier,Morocco,2022-10-25
+C00846,Customer 0846,Manchester,United Kingdom,2021-12-12
+C00847,Customer 0847,Casablanca,Morocco,2021-10-30
+C00848,Customer 0848,Los Angeles,United States,2022-09-05
+C00849,Customer 0849,Munich,Germany,2021-05-20
+C00850,Customer 0850,Paris,France,2022-03-12
+C00851,Customer 0851,Casablanca,Morocco,2022-11-07
+C00852,Customer 0852,Birmingham,United Kingdom,2022-03-11
+C00853,Customer 0853,Munich,Germany,2021-05-22
+C00854,Customer 0854,Toulouse,France,2021-11-26
+C00855,Customer 0855,Austin,United States,2021-05-27
+C00856,Customer 0856,Toulouse,France,2021-05-16
+C00857,Customer 0857,Hamburg,Germany,2022-06-12
+C00858,Customer 0858,Utrecht,Netherlands,2022-12-15
+C00859,Customer 0859,Hamburg,Germany,2022-06-10
+C00860,Customer 0860,Munich,Germany,2021-01-04
+C00861,Customer 0861,Casablanca,Morocco,2022-01-02
+C00862,Customer 0862,Montreal,Canada,2022-08-16
+C00863,Customer 0863,Chicago,United States,2021-02-17
+C00864,Customer 0864,Lyon,France,2021-02-03
+C00865,Customer 0865,Toronto,Canada,2022-07-20
+C00866,Customer 0866,Seattle,United States,2022-05-08
+C00867,Customer 0867,Madrid,Spain,2021-12-12
+C00868,Customer 0868,Rotterdam,Netherlands,2021-12-07
+C00869,Customer 0869,Los Angeles,United States,2022-12-17
+C00870,Customer 0870,Rotterdam,Netherlands,2022-06-30
+C00871,Customer 0871,Cologne,Germany,2021-03-11
+C00872,Customer 0872,Edinburgh,United Kingdom,2022-10-05
+C00873,Customer 0873,Munich,Germany,2021-05-11
+C00874,Customer 0874,Edinburgh,United Kingdom,2022-03-19
+C00875,Customer 0875,Casablanca,Morocco,2021-10-09
+C00876,Customer 0876,Seville,Spain,2022-06-28
+C00877,Customer 0877,Marseille,France,2022-02-06
+C00878,Customer 0878,Seattle,United States,2021-11-24
+C00879,Customer 0879,Rabat,Morocco,2022-01-06
+C00880,Customer 0880,Seattle,United States,2022-01-05
+C00881,Customer 0881,Marrakech,Morocco,2021-04-19
+C00882,Customer 0882,Seville, SPAIN ,2022-11-13
+C00883,Customer 0883,Toronto,Canada,2022-05-29
+C00884,Customer 0884,Toulouse,France,2021-11-07
+C00885,Customer 0885,Hamburg,Germany,2022-03-27
+C00886,Customer 0886,Madrid,Spain,2021-12-24
+C00887,Customer 0887,Manchester,United Kingdom,2021-04-17
+C00888,Customer 0888,Toronto,Canada,2022-01-04
+C00889,Customer 0889,Toronto,Canada,2022-03-31
+C00890,Customer 0890,Berlin,Germany,2021-12-03
+C00891,Customer 0891,Paris,France,2021-06-27
+C00892,Customer 0892,Casablanca,Morocco,2021-09-28
+C00893,Customer 0893,Cologne,Germany,2022-11-28
+C00894,Customer 0894,Seville,Spain,2021-03-04
+C00895,Customer 0895,Austin,United States,2021-05-23
+C00896,Customer 0896,Rabat,Morocco,2021-06-11
+C00897,Customer 0897,Rabat,Morocco,2021-08-27
+C00898,Customer 0898,Manchester,United Kingdom,2022-08-13
+C00899,Customer 0899,Montreal,Canada,2022-11-28
+C00900,Customer 0900, barcelona ,Spain,2022-09-29
+C00901,Customer 0901,Chicago,United States,2022-12-26
+C00902,Customer 0902,Vancouver,Canada,2021-05-14
+C00903,Customer 0903,Calgary,Canada,2022-11-15
+C00904,Customer 0904,Rabat,Morocco,2022-07-12
+C00905,Customer 0905,Paris,France,2021-01-12
+C00906,Customer 0906,Calgary,Canada,2021-12-25
+C00907,Customer 0907,Paris,France,2022-04-05
+C00908,Customer 0908,Eindhoven,Netherlands,2021-12-18
+C00909,Customer 0909,New York,United States,2022-08-11
+C00910,Customer 0910,Rabat,Morocco,2021-09-01
+C00911,Customer 0911,Valencia,Spain,2021-05-28
+C00912,Customer 0912,Lyon,France,2021-10-18
+C00913,Customer 0913,Marrakech,Morocco,2022-05-18
+C00914,Customer 0914,Edinburgh,United Kingdom,2022-12-11
+C00915,Customer 0915,Casablanca,Morocco,2022-02-26
+C00916,Customer 0916,Hamburg,Germany,2022-05-27
+C00917,Customer 0917,Manchester,United Kingdom,2022-10-05
+C00918,Customer 0918,Birmingham,United Kingdom,2022-04-28
+C00919,Customer 0919,Marrakech,Morocco,2022-11-28
+C00920,Customer 0920,Barcelona,Spain,2021-08-21
+C00921,Customer 0921,Amsterdam,Netherlands,2022-11-26
+C00922,Customer 0922,Marrakech,Morocco,2022-12-17
+C00923,Customer 0923,Birmingham,United Kingdom,2021-11-18
+C00924,Customer 0924,Barcelona,Spain,2021-05-14
+C00925,Customer 0925,Valencia,Spain,2021-11-23
+C00926,Customer 0926,Austin,United States,2021-08-26
+C00927,Customer 0927,Seattle,United States,2022-01-09
+C00928,Customer 0928,Madrid,Spain,2021-08-21
+C00929,Customer 0929,Seattle,United States,2022-02-24
+C00930,Customer 0930, marrakech ,Morocco,2021-11-17
+C00931,Customer 0931,Chicago,United States,2021-12-03
+C00932,Customer 0932,Valencia,Spain,2021-12-12
+C00933,Customer 0933,Vancouver,Canada,2022-08-14
+C00934,Customer 0934,Tangier,Morocco,2022-02-13
+C00935,Customer 0935,Amsterdam,Netherlands,2022-12-06
+C00936,Customer 0936,Calgary,Canada,2022-10-15
+C00937,Customer 0937,Manchester,United Kingdom,2021-11-15
+C00938,Customer 0938,Toronto,Canada,2022-04-27
+C00939,Customer 0939,Toronto,Canada,2021-04-24
+C00940,Customer 0940,Hamburg,Germany,2022-02-22
+C00941,Customer 0941,Chicago,United States,2022-11-04
+C00942,Customer 0942,Manchester,United Kingdom,2022-01-05
+C00943,Customer 0943,Austin,United States,2022-04-03
+C00944,Customer 0944,Montreal,Canada,2022-02-16
+C00945,Customer 0945,Seville,Spain,2021-01-03
+C00946,Customer 0946,Tangier,Morocco,2022-09-21
+C00947,Customer 0947,Vancouver,Canada,2022-09-17
+C00948,Customer 0948,Tangier,Morocco,2021-04-15
+C00949,Customer 0949,Utrecht,Netherlands,2022-01-27
+C00950,Customer 0950,Rabat,Morocco,2022-05-25
+C00951,Customer 0951,Vancouver,Canada,2022-07-09
+C00952,Customer 0952,London,United Kingdom,2022-10-22
+C00953,Customer 0953,Munich,Germany,2022-05-24
+C00954,Customer 0954,Marseille,France,2022-12-16
+C00955,Customer 0955,Rabat,Morocco,2021-03-20
+C00956,Customer 0956,Eindhoven,Netherlands,2021-09-16
+C00957,Customer 0957,Chicago,United States,2022-06-28
+C00958,Customer 0958,Berlin,Germany,2022-07-18
+C00959,Customer 0959,Austin,United States,2021-10-23
+C00960,Customer 0960,Austin,United States,2021-12-15
+C00961,Customer 0961,Manchester,United Kingdom,2022-04-26
+C00962,Customer 0962,Munich,Germany,2022-01-04
+C00963,Customer 0963,Toronto,Canada,2021-05-29
+C00964,Customer 0964,Utrecht,Netherlands,2022-04-28
+C00965,Customer 0965,London,United Kingdom,2021-11-30
+C00966,Customer 0966,Seattle,United States,2022-02-05
+C00967,Customer 0967,Manchester,United Kingdom,2021-12-20
+C00968,Customer 0968,Toronto,Canada,2021-12-01
+C00969,Customer 0969,Berlin,Germany,2021-08-21
+C00970,Customer 0970,Toulouse,France,2022-02-08
+C00971,Customer 0971,Chicago,United States,2021-06-11
+C00972,Customer 0972,New York,United States,2021-12-19
+C00973,Customer 0973,Cologne,Germany,2021-10-23
+C00974,Customer 0974,Calgary,Canada,2022-12-22
+C00975,Customer 0975,Lyon,France,2022-06-09
+C00976,Customer 0976,Madrid,Spain,2022-01-29
+C00977,Customer 0977,Hamburg,Germany,2021-12-23
+C00978,Customer 0978,Lyon,France,2022-12-01
+C00979,Customer 0979,Munich,Germany,2021-11-29
+C00980,Customer 0980,Cologne,Germany,2021-04-24
+C00981,Customer 0981,Seattle,United States,2021-01-03
+C00982,Customer 0982,New York,United States,2021-10-14
+C00983,Customer 0983,Rabat,Morocco,2021-08-11
+C00984,Customer 0984,London,United Kingdom,2022-09-03
+C00985,Customer 0985,Tangier,Morocco,2022-06-05
+C00986,Customer 0986,New York,United States,2022-01-06
+C00987,Customer 0987,Rotterdam,Netherlands,2021-02-03
+C00988,Customer 0988,Paris,France,2022-06-12
+C00989,Customer 0989,Barcelona,Spain,2022-06-08
+C00990,Customer 0990,Los Angeles,United States,2021-10-20
+C00991,Customer 0991,Seattle,United States,2022-04-25
+C00992,Customer 0992,Montreal,Canada,2021-06-22
+C00993,Customer 0993,Chicago,United States,2021-05-19
+C00994,Customer 0994,Birmingham,United Kingdom,2021-09-21
+C00995,Customer 0995,Vancouver,Canada,2021-07-02
+C00996,Customer 0996,Marrakech,Morocco,2021-09-02
+C00997,Customer 0997,Amsterdam,Netherlands,2021-05-11
+C00998,Customer 0998,Munich,Germany,2021-12-23
+C00999,Customer 0999,New York,United States,2022-08-07
+C01000,Customer 1000,Austin,United States,2021-01-31
+C01001,Customer 1001,Chicago,United States,2021-04-18
+C01002,Customer 1002,Austin,United States,2022-01-14
+C01003,Customer 1003,Chicago,United States,2022-04-10
+C01004,Customer 1004,Berlin,Germany,2021-03-10
+C01005,Customer 1005,Austin,United States,2022-08-04
+C01006,Customer 1006,Lyon,France,2022-09-11
+C01007,Customer 1007,Berlin,Germany,2021-12-31
+C01008,Customer 1008,Rabat,Morocco,2022-07-22
+C01009,Customer 1009,Tangier,Morocco,2021-12-16
+C01010,Customer 1010,Manchester,United Kingdom,2022-01-10
+C01011,Customer 1011,Rabat,Morocco,2022-10-28
+C01012,Customer 1012,Austin,United States,2021-09-16
+C01013,Customer 1013,Chicago,United States,2022-03-23
+C01014,Customer 1014,Barcelona,Spain,2022-09-14
+C01015,Customer 1015,Chicago,United States,2021-10-06
+C01016,Customer 1016,Montreal,Canada,2021-09-13
+C01017,Customer 1017,Seattle,United States,2022-09-23
+C01018,Customer 1018,Montreal,Canada,2021-05-17
+C01019,Customer 1019,Rotterdam,Netherlands,2021-09-13
+C01020,Customer 1020,Montreal,Canada,2022-07-24
+C01021,Customer 1021,Manchester,United Kingdom,2022-12-24
+C01022,Customer 1022,Seattle,United States,2022-12-25
+C01023,Customer 1023,Toulouse,France,2022-12-04
+C01024,Customer 1024,Calgary,Canada,2021-11-02
+C01025,Customer 1025,Munich,Germany,2021-07-13
+C01026,Customer 1026,Montreal,Canada,2021-02-22
+C01027,Customer 1027,Marrakech,Morocco,2022-04-23
+C01028,Customer 1028,Los Angeles,United States,2022-07-28
+C01029,Customer 1029,Munich,Germany,2022-11-09
+C01030,Customer 1030,Seville,Spain,2022-11-30
+C01031,Customer 1031,New York,United States,2021-04-14
+C01032,Customer 1032,Chicago,United States,2021-06-18
+C01033,Customer 1033,Paris,France,2021-11-26
+C01034,Customer 1034,Cologne,Germany,2021-09-16
+C01035,Customer 1035,Edinburgh,United Kingdom,2021-10-08
+C01036,Customer 1036,London,United Kingdom,2022-09-18
+C01037,Customer 1037,Munich,Germany,2022-01-07
+C01038,Customer 1038,Seattle,United States,2022-03-06
+C01039,Customer 1039,Seattle,United States,2021-09-30
+C01040,Customer 1040,Marrakech,Morocco,2022-08-14
+C01041,Customer 1041,Utrecht,Netherlands,2022-10-07
+C01042,Customer 1042,Birmingham,United Kingdom,2021-10-27
+C01043,Customer 1043,Marrakech,Morocco,2022-01-24
+C01044,Customer 1044,Manchester,United Kingdom,2021-01-08
+C01045,Customer 1045,New York,United States,2021-08-18
+C01046,Customer 1046,Seattle,United States,2021-11-08
+C01047,Customer 1047,Chicago,United States,2021-10-01
+C01048,Customer 1048,Munich,Germany,2022-09-15
+C01049,Customer 1049,Seattle,United States,2021-11-09
+C01050,Customer 1050,Rabat,Morocco,2022-09-17
+C01051,Customer 1051,Seville,Spain,2022-07-12
+C01052,Customer 1052,Chicago,United States,2022-05-07
+C01053,Customer 1053,Los Angeles,United States,2021-10-31
+C01054,Customer 1054,Los Angeles,United States,2022-06-05
+C01055,Customer 1055,Austin,United States,2021-06-27
+C01056,Customer 1056,Toronto,Canada,2021-07-25
+C01057,Customer 1057,Manchester,United Kingdom,2022-01-16
+C01058,Customer 1058,Edinburgh,United Kingdom,2021-01-17
+C01059,Customer 1059,Austin,United States,2022-08-11
+C01060,Customer 1060,Madrid,Spain,2021-02-09
+C01061,Customer 1061,Eindhoven,Netherlands,2022-09-11
+C01062,Customer 1062,Tangier,Morocco,2021-05-01
+C01063,Customer 1063,New York,United States,2022-10-07
+C01064,Customer 1064,Birmingham,United Kingdom,2021-01-01
+C01065,Customer 1065,Los Angeles,United States,2021-08-07
+C01066,Customer 1066,Madrid,Spain,2021-09-09
+C01067,Customer 1067,Marseille,France,2021-05-10
+C01068,Customer 1068,Munich,Germany,2022-02-06
+C01069,Customer 1069,London,United Kingdom,2021-05-20
+C01070,Customer 1070,Birmingham,United Kingdom,2021-10-02
+C01071,Customer 1071,Toronto,Canada,2021-12-17
+C01072,Customer 1072,Utrecht,Netherlands,2021-04-18
+C01073,Customer 1073,Chicago,United States,2021-03-20
+C01074,Customer 1074,Calgary,Canada,2021-11-10
+C01075,Customer 1075,Toronto,Canada,2022-05-04
+C01076,Customer 1076,Utrecht,Netherlands,2021-03-30
+C01077,Customer 1077,Munich,Germany,2021-12-13
+C01078,Customer 1078,Chicago,United States,2021-03-29
+C01079,Customer 1079,New York,United States,2022-12-12
+C01080,Customer 1080,Vancouver,Canada,2021-03-29
+C01081,Customer 1081,Rotterdam,Netherlands,2021-11-29
+C01082,Customer 1082,Austin,United States,2021-06-03
+C01083,Customer 1083,Berlin,Germany,2022-07-06
+C01084,Customer 1084,Casablanca,Morocco,2022-10-27
+C01085,Customer 1085,Amsterdam,Netherlands,2022-01-30
+C01086,Customer 1086,London,United Kingdom,2022-06-28
+C01087,Customer 1087,Marseille,France,2021-05-04
+C01088,Customer 1088,Berlin,Germany,2022-10-25
+C01089,Customer 1089,Chicago,United States,2021-04-30
+C01090,Customer 1090,Rotterdam,Netherlands,2021-09-04
+C01091,Customer 1091,Los Angeles,United States,2021-02-16
+C01092,Customer 1092,Rotterdam,Netherlands,2022-11-29
+C01093,Customer 1093,Cologne,Germany,2022-02-02
+C01094,Customer 1094,Edinburgh,United Kingdom,2022-02-08
+C01095,Customer 1095,Barcelona,Spain,2021-11-23
+C01096,Customer 1096,Toronto,Canada,2022-06-24
+C01097,Customer 1097,Vancouver,Canada,2021-08-28
+C01098,Customer 1098,New York,United States,2022-09-24
+C01099,Customer 1099,Edinburgh,United Kingdom,2021-05-30
+C01100,Customer 1100,Seville,Spain,2022-01-15
+C01101,Customer 1101,New York,United States,2021-10-29
+C01102,Customer 1102,Vancouver,Canada,2021-02-28
+C01103,Customer 1103,Montreal,Canada,2021-12-01
+C01104,Customer 1104,Austin,United States,2022-07-25
+C01105,Customer 1105,Marrakech,Morocco,2021-01-28
+C01106,Customer 1106,Chicago,United States,2022-09-13
+C01107,Customer 1107,Lyon,France,2021-07-27
+C01108,Customer 1108,Toronto,Canada,2021-01-26
+C01109,Customer 1109,Valencia,Spain,2022-05-03
+C01110,Customer 1110,Berlin,Germany,2021-06-19
+C01111,Customer 1111,Toulouse,France,2021-01-14
+C01112,Customer 1112, hamburg ,Germany,2021-05-21
+C01113,Customer 1113,New York,United States,2022-06-22
+C01114,Customer 1114,Manchester,United Kingdom,2021-09-13
+C01115,Customer 1115,Cologne,Germany,2022-01-10
+C01116,Customer 1116,Los Angeles,United States,2021-07-08
+C01117,Customer 1117,Austin,United States,2022-01-26
+C01118,Customer 1118,Austin,United States,2021-04-24
+C01119,Customer 1119,Vancouver,Canada,2022-06-24
+C01120,Customer 1120,Cologne,Germany,2021-11-18
+C01121,Customer 1121,Austin,United States,2022-04-04
+C01122,Customer 1122,Rabat,Morocco,2021-10-26
+C01123,Customer 1123,Utrecht,Netherlands,2021-09-28
+C01124,Customer 1124,Chicago,United States,2022-05-04
+C01125,Customer 1125,Eindhoven,Netherlands,2022-10-21
+C01126,Customer 1126,Austin,United States,2022-07-07
+C01127,Customer 1127,Tangier,Morocco,2022-08-28
+C01128,Customer 1128,Paris,France,2022-03-16
+C01129,Customer 1129,Birmingham,United Kingdom,2022-01-12
+C01130,Customer 1130,Rotterdam,Netherlands,2022-09-21
+C01131,Customer 1131,London,United Kingdom,2021-10-22
+C01132,Customer 1132,Marrakech,Morocco,2021-08-16
+C01133,Customer 1133,Paris,France,2022-06-28
+C01134,Customer 1134,Berlin,Germany,2022-11-14
+C01135,Customer 1135,Toulouse,France,2022-06-23
+C01136,Customer 1136,Seattle,United States,2022-01-23
+C01137,Customer 1137,Chicago,United States,2021-03-27
+C01138,Customer 1138,Chicago,United States,2022-03-01
+C01139,Customer 1139,Rabat,Morocco,2022-09-28
+C01140,Customer 1140,Toulouse,France,2021-07-19
+C01141,Customer 1141,Lyon,France,2021-10-04
+C01142,Customer 1142,Chicago,United States,2022-09-05
+C01143,Customer 1143,Marrakech,Morocco,2021-10-11
+C01144,Customer 1144,Tangier,Morocco,2022-11-05
+C01145,Customer 1145, vancouver ,Canada,2022-05-13
+C01146,Customer 1146,Los Angeles,United States,2021-11-28
+C01147,Customer 1147, new york ,United States,2021-06-27
+C01148,Customer 1148,London,United Kingdom,2021-05-17
+C01149,Customer 1149,Madrid,Spain,2022-06-13
+C01150,Customer 1150,Montreal,Canada,2022-02-25
+C01151,Customer 1151,Seville,Spain,2022-11-19
+C01152,Customer 1152,Cologne,Germany,2022-07-30
+C01153,Customer 1153,New York,United States,2021-09-20
+C01154,Customer 1154,Munich,Germany,2022-02-06
+C01155,Customer 1155,Casablanca,Morocco,2021-06-11
+C01156,Customer 1156,New York,United States,2022-12-03
+C01157,Customer 1157,London,United Kingdom,2021-08-27
+C01158,Customer 1158, berlin ,Germany,2021-08-23
+C01159,Customer 1159,Hamburg,Germany,2021-08-08
+C01160,Customer 1160,Eindhoven,Netherlands,2021-10-28
+C01161,Customer 1161,Toronto,Canada,2022-10-06
+C01162,Customer 1162,Austin,United States,2021-04-10
+C01163,Customer 1163,Madrid,Spain,2021-05-24
+C01164,Customer 1164,Utrecht,Netherlands,2021-12-25
+C01165,Customer 1165,Amsterdam,Netherlands,2022-07-02
+C01166,Customer 1166,Edinburgh,United Kingdom,2021-02-12
+C01167,Customer 1167,Chicago,United States,2022-11-01
+C01168,Customer 1168,Edinburgh,United Kingdom,2021-01-19
+C01169,Customer 1169,Chicago,United States,2021-02-17
+C01170,Customer 1170,Marrakech,Morocco,2021-04-11
+C01171,Customer 1171,Edinburgh,United Kingdom,2022-01-12
+C01172,Customer 1172,Valencia,Spain,2022-07-11
+C01173,Customer 1173,Tangier,Morocco,2022-05-09
+C01174,Customer 1174,Birmingham,United Kingdom,2022-10-07
+C01175,Customer 1175,Austin,United States,2021-09-15
+C01176,Customer 1176,New York,United States,2021-11-19
+C01177,Customer 1177,Cologne,Germany,2021-06-28
+C01178,Customer 1178,Casablanca,Morocco,2021-10-05
+C01179,Customer 1179,Valencia,Spain,2021-03-14
+C01180,Customer 1180,Amsterdam,Netherlands,2021-03-02
+C01181,Customer 1181,Chicago,United States,2022-09-06
+C01182,Customer 1182,Berlin,Germany,2021-03-04
+C01183,Customer 1183,Vancouver,Canada,2022-06-30
+C01184,Customer 1184,Marseille,France,2021-12-08
+C01185,Customer 1185,Chicago,United States,2022-05-21
+C01186,Customer 1186,Cologne,Germany,2022-11-26
+C01187,Customer 1187,Austin,United States,2022-09-20
+C01188,Customer 1188,Edinburgh,United Kingdom,2022-10-15
+C01189,Customer 1189,Cologne,Germany,2022-08-21
+C01190,Customer 1190,Rotterdam,Netherlands,2022-07-20
+C01191,Customer 1191, london ,United Kingdom,2021-08-26
+C01192,Customer 1192,Paris,France,2021-03-22
+C01193,Customer 1193,Los Angeles,United States,2022-09-02
+C01194,Customer 1194,Marrakech,Morocco,2022-03-27
+C01195,Customer 1195,,United Kingdom,2021-05-06
+C01196,Customer 1196,New York,United States,2022-07-24
+C01197,Customer 1197,Tangier,Morocco,2022-01-21
+C01198,Customer 1198,Barcelona,Spain,2022-07-01
+C01199,Customer 1199,Berlin,Germany,2022-11-26
+C01200,Customer 1200,Casablanca,Morocco,2022-05-14
+C01201,Customer 1201,Tangier,Morocco,2022-03-24
+C01202,Customer 1202,Calgary,Canada,2022-08-03
+C01203,Customer 1203,Munich,Germany,2022-10-17
+C01204,Customer 1204,Madrid,Spain,2022-12-18
+C01205,Customer 1205,Marseille,France,2022-06-26
+C01206,Customer 1206,Manchester,United Kingdom,2022-10-12
+C01207,Customer 1207,Marrakech,Morocco,2021-06-17
+C01208,Customer 1208,New York,United States,2022-10-08
+C01209,Customer 1209,Edinburgh,United Kingdom,2021-03-09
+C01210,Customer 1210,Vancouver,Canada,2022-02-14
+C01211,Customer 1211,Casablanca,Morocco,2021-12-31
+C01212,Customer 1212,Lyon,France,2021-04-23
+C01213,Customer 1213,New York,United States,2022-12-18
+C01214,Customer 1214,Toulouse,France,2022-08-01
+C01215,Customer 1215,Casablanca,Morocco,2022-05-03
+C01216,Customer 1216,Rotterdam,Netherlands,2022-08-15
+C01217,Customer 1217,Austin,United States,2021-12-11
+C01218,Customer 1218,Vancouver,Canada,2021-05-19
+C01219,Customer 1219,New York,United States,2021-07-12
+C01220,Customer 1220,Chicago,United States,2022-12-15
+C01221,Customer 1221,Paris,France,2022-07-21
+C01222,Customer 1222,Edinburgh,,2021-06-09
+C01223,Customer 1223,Seville,Spain,2022-11-07
+C01224,Customer 1224,Seattle,United States,2022-07-11
+C01225,Customer 1225,Chicago,United States,2021-05-30
+C01226,Customer 1226,Tangier,Morocco,2022-04-15
+C01227,Customer 1227,Barcelona,Spain,2021-11-07
+C01228,Customer 1228,Tangier,Morocco,2021-07-15
+C01229,Customer 1229,Lyon,France,2022-07-22
+C01230,Customer 1230,Austin,United States,2021-05-06
+C01231,Customer 1231,Marseille,France,2021-10-17
+C01232,Customer 1232,London,United Kingdom,2021-04-02
+C01233,Customer 1233,Los Angeles,United States,2021-11-22
+C01234,Customer 1234,Chicago,United States,2022-02-01
+C01235,Customer 1235,Edinburgh,United Kingdom,2021-12-24
+C01236,Customer 1236,London,United Kingdom,2022-11-17
+C01237,Customer 1237,Birmingham,United Kingdom,2021-03-21
+C01238,Customer 1238,Berlin,Germany,2022-02-19
+C01239,Customer 1239,Edinburgh,United Kingdom,2022-02-16
+C01240,Customer 1240,Amsterdam,Netherlands,2022-01-17
+C01241,Customer 1241,Cologne,Germany,2021-04-12
+C01242,Customer 1242,Manchester,United Kingdom,2022-01-27
+C01243,Customer 1243,Madrid,Spain,2021-01-31
+C01244,Customer 1244,Paris,France,2022-02-12
+C01245,Customer 1245,Seattle,United States,2022-09-30
+C01246,Customer 1246,Munich,Germany,2022-05-28
+C01247,Customer 1247,Seattle,United States,2021-04-13
+C01248,Customer 1248,Austin,United States,2022-04-07
+C01249,Customer 1249,Manchester,United Kingdom,2021-11-06
+C01250,Customer 1250,Calgary,Canada,2021-12-26
+C01251,Customer 1251,Manchester,United Kingdom,2021-01-18
+C01252,Customer 1252,Toulouse,France,2021-05-01
+C01253,Customer 1253,Rabat,Morocco,2022-09-01
+C01254,Customer 1254,Los Angeles,United States,2022-01-25
+C01255,Customer 1255,Austin,United States,2021-12-15
+C01256,Customer 1256,Seattle,United States,2022-09-06
+C01257,Customer 1257,Vancouver, CANADA ,2022-01-02
+C01258,Customer 1258,Eindhoven,Netherlands,2021-11-20
+C01259,Customer 1259,Toronto,Canada,2022-04-30
+C01260,Customer 1260,Chicago,United States,2021-05-03
+C01261,Customer 1261,Edinburgh,United Kingdom,2022-03-09
+C01262,Customer 1262,Paris,France,2021-04-04
+C01263,Customer 1263,Chicago,United States,2022-08-06
+C01264,Customer 1264,Birmingham,United Kingdom,2021-09-26
+C01265,Customer 1265,Cologne,Germany,2022-01-27
+C01266,Customer 1266,Toulouse,France,2021-03-08
+C01267,Customer 1267,London,United Kingdom,2021-07-22
+C01268,Customer 1268,Berlin,Germany,2022-04-02
+C01269,Customer 1269,Toronto,Canada,2021-10-22
+C01270,Customer 1270,Hamburg,Germany,2022-12-03
+C01271,Customer 1271,Birmingham,United Kingdom,2021-06-28
+C01272,Customer 1272,Vancouver,Canada,2021-07-18
+C01273,Customer 1273,Vancouver,Canada,2021-03-01
+C01274,Customer 1274,Chicago,United States,2022-09-06
+C01275,Customer 1275,Edinburgh,United Kingdom,2022-02-02
+C01276,Customer 1276,Eindhoven,Netherlands,2021-12-04
+C01277,Customer 1277,New York,United States,2021-06-18
+C01278,Customer 1278,Seattle,United States,2021-06-19
+C01279,Customer 1279,Manchester,United Kingdom,2021-03-28
+C01280,Customer 1280,Paris,France,2022-11-05
+C01281,Customer 1281,Montreal,Canada,2022-08-29
+C01282,Customer 1282,Seville,Spain,2022-01-24
+C01283,Customer 1283,Manchester,United Kingdom,2022-06-05
+C01284,Customer 1284,Chicago,United States,2022-09-25
+C01285,Customer 1285,Cologne,Germany,2021-05-11
+C01286,Customer 1286,Los Angeles,United States,2021-06-01
+C01287,Customer 1287,Austin,United States,2022-05-30
+C01288,Customer 1288,Valencia,Spain,2021-01-10
+C01289,Customer 1289,Chicago,United States,2021-11-12
+C01290,Customer 1290,Los Angeles,United States,2022-07-21
+C01291,Customer 1291,New York,United States,2021-01-07
+C01292,Customer 1292,Los Angeles,United States,2022-01-15
+C01293,Customer 1293,Austin,United States,2021-05-25
+C01294,Customer 1294,Birmingham,United Kingdom,2022-11-02
+C01295,Customer 1295,Casablanca,Morocco,2021-11-30
+C01296,Customer 1296,Rotterdam,Netherlands,2021-07-22
+C01297,Customer 1297,Utrecht,Netherlands,2022-09-22
+C01298,Customer 1298,London,United Kingdom,2021-01-24
+C01299,Customer 1299,Calgary,Canada,2022-03-04
+C01300,Customer 1300,Tangier,Morocco,2022-05-12
+C01301,Customer 1301,Edinburgh,United Kingdom,2021-12-08
+C01302,Customer 1302,New York,United States,2021-06-02
+C01303,Customer 1303,Hamburg,Germany,2022-05-19
+C01304,Customer 1304,New York,United States,2022-09-18
+C01305,Customer 1305,London,United Kingdom,2021-01-04
+C01306,Customer 1306,Madrid,Spain,2022-01-05
+C01307,Customer 1307,Seattle,United States,2021-05-27
+C01308,Customer 1308,Marrakech,Morocco,2022-12-05
+C01309,Customer 1309,Seattle,United States,2022-07-02
+C01310,Customer 1310,Seville,Spain,2021-12-08
+C01311,Customer 1311,London,United Kingdom,2022-09-26
+C01312,Customer 1312,Amsterdam,Netherlands,2022-12-13
+C01313,Customer 1313,London,United Kingdom,2022-12-24
+C01314,Customer 1314,Los Angeles,United States,2021-04-04
+C01315,Customer 1315,Montreal,Canada,2022-04-30
+C01316,Customer 1316,Rotterdam,Netherlands,2021-05-18
+C01317,Customer 1317,Seattle,United States,2021-11-30
+C01318,Customer 1318,Montreal,Canada,2021-10-04
+C01319,Customer 1319,Casablanca,Morocco,2022-04-29
+C01320,Customer 1320,Tangier,Morocco,2021-08-04
+C01321,Customer 1321,Paris,France,2021-03-21
+C01322,Customer 1322,New York,United States,2022-02-11
+C01323,Customer 1323,Munich,Germany,2022-11-28
+C01324,Customer 1324,Toulouse,France,2022-05-10
+C01325,Customer 1325,Berlin,Germany,2021-07-08
+C01326,Customer 1326,Birmingham,United Kingdom,2021-04-30
+C01327,Customer 1327, barcelona ,Spain,2021-06-27
+C01328,Customer 1328,Toronto,Canada,2022-12-08
+C01329,Customer 1329,Munich,Germany,2022-11-10
+C01330,Customer 1330,New York,United States,2022-09-27
+C01331,Customer 1331,Utrecht,Netherlands,2021-11-02
+C01332,Customer 1332,Manchester,United Kingdom,2021-11-15
+C01333,Customer 1333,Cologne,Germany,2021-06-07
+C01334,Customer 1334,Marrakech,Morocco,2022-05-30
+C01335,Customer 1335,Austin,United States,2022-10-21
+C01336,Customer 1336,Lyon,France,2022-04-06
+C01337,Customer 1337,Los Angeles,United States,2021-05-19
+C01338,Customer 1338,Los Angeles,United States,2021-06-12
+C01339,Customer 1339, los angeles ,United States,2021-01-18
+C01340,Customer 1340,Madrid,Spain,2022-07-08
+C01341,Customer 1341,Munich,Germany,2021-08-11
+C01342,Customer 1342,Munich,Germany,2022-04-15
+C01343,Customer 1343,Austin,United States,2021-06-16
+C01344,Customer 1344,Los Angeles,United States,2021-04-22
+C01345,Customer 1345,Paris,France,2021-12-04
+C01346,Customer 1346,Eindhoven,Netherlands,2021-11-21
+C01347,Customer 1347,Los Angeles,United States,2022-03-15
+C01348,Customer 1348,New York,United States,2021-03-28
+C01349,Customer 1349,Rabat,Morocco,2021-12-28
+C01350,Customer 1350,Austin,United States,2022-07-17
+C01351,Customer 1351,Montreal,Canada,2021-06-01
+C01352,Customer 1352,Los Angeles,United States,2022-10-28
+C01353,Customer 1353,Montreal,Canada,2022-01-12
+C01354,Customer 1354,Marseille,France,2022-10-13
+C01355,Customer 1355,London,United Kingdom,2021-08-15
+C01356,Customer 1356,Berlin,Germany,2021-08-14
+C01357,Customer 1357,Manchester,United Kingdom,2021-01-17
+C01358,Customer 1358,Eindhoven,Netherlands,2022-11-13
+C01359,Customer 1359,Vancouver,Canada,2022-02-13
+C01360,Customer 1360,Vancouver,Canada,2022-10-13
+C01361,Customer 1361,Munich,Germany,2021-04-19
+C01362,Customer 1362,London,United Kingdom,2021-04-10
+C01363,Customer 1363,Edinburgh,United Kingdom,2022-04-16
+C01364,Customer 1364,Los Angeles,United States,2022-06-22
+C01365,Customer 1365,Barcelona,Spain,2021-01-28
+C01366,Customer 1366,Berlin,Germany,2021-06-12
+C01367,Customer 1367,Amsterdam,Netherlands,2022-11-27
+C01368,Customer 1368,London,United Kingdom,2021-06-29
+C01369,Customer 1369,Utrecht,Netherlands,2022-12-19
+C01370,Customer 1370,Rabat,Morocco,2021-09-20
+C01371,Customer 1371,Los Angeles,United States,2022-12-29
+C01372,Customer 1372,Tangier,Morocco,2021-01-14
+C01373,Customer 1373,Madrid,Spain,2021-04-30
+C01374,Customer 1374,Utrecht,Netherlands,2022-06-13
+C01375,Customer 1375,Vancouver,Canada,2021-05-07
+C01376,Customer 1376,Birmingham,United Kingdom,2021-09-20
+C01377,Customer 1377,Chicago,United States,2022-08-27
+C01378,Customer 1378,New York,United States,2021-04-30
+C01379,Customer 1379,Birmingham,United Kingdom,2021-06-12
+C01380,Customer 1380,Rotterdam,Netherlands,2022-03-18
+C01381,Customer 1381,Los Angeles,United States,2022-02-08
+C01382,Customer 1382,Tangier,Morocco,2022-06-20
+C01383,Customer 1383,Marseille,France,2021-01-06
+C01384,Customer 1384,Manchester,United Kingdom,2021-01-12
+C01385,Customer 1385,Paris,France,2022-08-04
+C01386,Customer 1386,Hamburg,Germany,2022-06-21
+C01387,Customer 1387,Cologne,Germany,2021-02-16
+C01388,Customer 1388,Madrid,Spain,2021-01-07
+C01389,Customer 1389,Berlin,Germany,2021-02-16
+C01390,Customer 1390,Berlin,Germany,2022-02-25
+C01391,Customer 1391,Toulouse,France,2022-03-06
+C01392,Customer 1392,Seville,Spain,2021-05-18
+C01393,Customer 1393,Berlin,Germany,2021-05-21
+C01394,Customer 1394,Lyon,France,2021-06-22
+C01395,Customer 1395,Edinburgh,United Kingdom,2022-06-04
+C01396,Customer 1396,Valencia,Spain,2022-06-07
+C01397,Customer 1397,Calgary,Canada,2022-10-04
+C01398,Customer 1398,Paris,france,2022-12-12
+C01399,Customer 1399,Los Angeles,United States,2021-12-04
+C01400,Customer 1400,Edinburgh,United Kingdom,2022-05-23
+C01401,Customer 1401,New York,United States,2021-05-01
+C01402,Customer 1402,Barcelona,Spain,2022-09-18
+C01403,Customer 1403,Montreal,Canada,2021-08-16
+C01404,Customer 1404,Vancouver,Canada,2022-06-02
+C01405,Customer 1405,London,United Kingdom,2021-07-23
+C01406,Customer 1406,Lyon,France,2021-12-16
+C01407,Customer 1407,Toulouse,France,2022-08-13
+C01408,Customer 1408,New York,United States,2021-08-25
+C01409,Customer 1409,New York,United States,2022-11-20
+C01410,Customer 1410,Lyon,France,2021-11-17
+C01411,Customer 1411,Austin,United States,2021-07-15
+C01412,Customer 1412,Hamburg,Germany,2021-06-27
+C01413,Customer 1413,Austin,United States,2021-03-24
+C01414,Customer 1414,Chicago,United States,2022-01-18
+C01415,Customer 1415,Chicago,United States,2021-04-08
+C01416,Customer 1416,Lyon,France,2022-07-10
+C01417,Customer 1417, marrakech ,Morocco,2021-10-28
+C01418,Customer 1418,London,United Kingdom,2022-12-17
+C01419,Customer 1419,Manchester,United Kingdom,2022-10-03
+C01420,Customer 1420,Chicago,United States,2021-08-01
+C01421,Customer 1421,Birmingham,United Kingdom,2021-10-29
+C01422,Customer 1422,Toronto,Canada,2022-10-14
+C01423,Customer 1423,Austin,United States,2022-08-15
+C01424,Customer 1424,Marseille,,2022-11-30
+C01425,Customer 1425,Edinburgh,United Kingdom,2022-07-09
+C01426,Customer 1426,Munich,Germany,2021-05-03
+C01427,Customer 1427,Calgary,Canada,2021-07-21
+C01428,Customer 1428,Montreal,Canada,2022-05-29
+C01429,Customer 1429,Tangier,Morocco,2021-05-17
+C01430,Customer 1430,Toronto,Canada,2021-07-12
+C01431,Customer 1431,Seattle,United States,2021-12-11
+C01432,Customer 1432,,United Kingdom,2022-10-15
+C01433,Customer 1433,Eindhoven,Netherlands,2021-12-31
+C01434,Customer 1434,Seattle,United States,2021-03-24
+C01435,Customer 1435,Munich,Germany,2021-03-31
+C01436,Customer 1436,Casablanca,Morocco,2022-02-07
+C01437,Customer 1437,Tangier,Morocco,2021-07-11
+C01438,Customer 1438,Hamburg,Germany,2021-05-10
+C01439,Customer 1439,Edinburgh,United Kingdom,2021-07-18
+C01440,Customer 1440,Rabat,Morocco,2022-07-24
+C01441,Customer 1441,Valencia,Spain,2021-05-01
+C01442,Customer 1442,Cologne,Germany,2021-10-07
+C01443,Customer 1443,Marrakech,Morocco,2021-11-22
+C01444,Customer 1444,Marseille,France,2021-04-04
+C01445,Customer 1445,Toulouse,France,2021-06-13
+C01446,Customer 1446,Vancouver,Canada,2022-01-31
+C01447,Customer 1447,Vancouver,Canada,2022-02-18
+C01448,Customer 1448,Birmingham,United Kingdom,2022-06-20
+C01449,Customer 1449,Manchester,United Kingdom,2022-01-07
+C01450,Customer 1450,Montreal,Canada,2022-01-23
+C01451,Customer 1451,Chicago,United States,2022-02-19
+C01452,Customer 1452,Lyon,France,2021-08-30
+C01453,Customer 1453,Casablanca,Morocco,2021-11-01
+C01454,Customer 1454,Madrid,Spain,2021-01-24
+C01455,Customer 1455,Seville,Spain,2021-12-05
+C01456,Customer 1456,Austin,United States,2021-08-20
+C01457,Customer 1457,Cologne,Germany,2022-10-14
+C01458,Customer 1458, birmingham ,United Kingdom,2022-11-05
+C01459,Customer 1459,Seattle,United States,2022-05-07
+C01460,Customer 1460,Toulouse,France,2021-08-20
+C01461,Customer 1461,Chicago,United States,2022-08-24
+C01462,Customer 1462,Marseille,France,2021-05-04
+C01463,Customer 1463,Austin,United States,2022-01-24
+C01464,Customer 1464,Edinburgh,United Kingdom,2022-09-15
+C01465,Customer 1465,New York,United States,2022-01-09
+C01466,Customer 1466,Toronto,Canada,2021-07-26
+C01467,Customer 1467,Montreal,Canada,2022-08-11
+C01468,Customer 1468,Austin,United States,2021-09-22
+C01469,Customer 1469,Rabat,Morocco,2021-03-22
+C01470,Customer 1470,Marseille,France,2022-06-22
+C01471,Customer 1471,Toronto,Canada,2021-03-18
+C01472,Customer 1472,Chicago,United States,2021-08-29
+C01473,Customer 1473,Cologne,Germany,2022-12-05
+C01474,Customer 1474,New York,United States,2022-02-17
+C01475,Customer 1475,Seville,Spain,2022-09-30
+C01476,Customer 1476,Seville,Spain,2022-04-15
+C01477,Customer 1477,Cologne,Germany,2021-03-29
+C01478,Customer 1478,Utrecht,Netherlands,2022-05-06
+C01479,Customer 1479,Seattle,United States,2022-08-10
+C01480,Customer 1480,Marseille,France,2021-02-13
+C01481,Customer 1481,Valencia,Spain,2021-08-20
+C01482,Customer 1482,Montreal,Canada,2022-09-09
+C01483,Customer 1483,Los Angeles,US,2022-02-23
+C01484,Customer 1484,Seattle,United States,2022-12-24
+C01485,Customer 1485,Los Angeles,United States,2022-01-14
+C01486,Customer 1486,Marrakech,Morocco,2022-02-02
+C01487,Customer 1487,Munich,Germany,2021-07-10
+C01488,Customer 1488,Manchester,United Kingdom,2022-08-04
+C01489,Customer 1489,Los Angeles,United States,2021-08-20
+C01490,Customer 1490,Barcelona,Spain,2021-12-26
+C01491,Customer 1491,Toulouse,France,2021-03-24
+C01492,Customer 1492,Edinburgh,United Kingdom,2021-07-23
+C01493,Customer 1493,Calgary,Canada,2022-01-31
+C01494,Customer 1494,Madrid,Spain,2022-09-22
+C01495,Customer 1495,Birmingham,United Kingdom,2021-05-09
+C01496,Customer 1496,Marseille,France,2022-03-07
+C01497,Customer 1497,Lyon,France,2021-03-07
+C01498,Customer 1498,Berlin,Germany,2022-01-07
+C01499,Customer 1499,Seattle,United States,2021-01-28
+C01500,Customer 1500,New York,United States,2022-01-12
+C01501,Customer 1501,Rabat,Morocco,2021-03-05
+C01502,Customer 1502,Lyon,France,2021-07-27
+C01503,Customer 1503,Madrid,Spain,2021-08-21
+C01504,Customer 1504, seattle ,United States,2021-11-28
+C01505,Customer 1505,Paris,France,2022-03-27
+C01506,Customer 1506,Tangier,Morocco,2021-05-17
+C01507,Customer 1507,Paris,France,2022-12-09
+C01508,Customer 1508,Madrid,Spain,2021-08-22
+C01509,Customer 1509,Los Angeles,United States,2022-12-27
+C01510,Customer 1510,Utrecht,Netherlands,2021-06-26
+C01511,Customer 1511,Marseille,France,2022-09-24
+C01512,Customer 1512,Manchester,United Kingdom,2022-03-04
+C01513,Customer 1513,Hamburg,Germany,2021-03-29
+C01514,Customer 1514,New York,United States,2021-11-12
+C01515,Customer 1515,Seville,Spain,2021-10-27
+C01516,Customer 1516,Barcelona,Spain,2022-03-28
+C01517,Customer 1517,Utrecht,Netherlands,2021-11-19
+C01518,Customer 1518,Montreal,Canada,2021-01-26
+C01519,Customer 1519,Seville,Spain,2022-05-13
+C01520,Customer 1520,Los Angeles,United States,2022-09-23
+C01521,Customer 1521,Utrecht,Netherlands,2022-01-12
+C01522,Customer 1522,Toulouse,France,2022-07-10
+C01523,Customer 1523,Montreal,,2022-12-08
+C01524,Customer 1524,Lyon,France,2021-01-02
+C01525,Customer 1525,Edinburgh,United Kingdom,2021-09-18
+C01526,Customer 1526,Madrid,Spain,2022-02-12
+C01527,Customer 1527,Toulouse,France,2022-10-30
+C01528,Customer 1528,Utrecht,Netherlands,2021-07-27
+C01529,Customer 1529,Casablanca,Morocco,2022-09-16
+C01530,Customer 1530,Eindhoven,Netherlands,2021-10-19
+C01531,Customer 1531,Toronto,Canada,2021-02-14
+C01532,Customer 1532,Calgary,Canada,2022-03-30
+C01533,Customer 1533,Rabat,Morocco,2021-04-16
+C01534,Customer 1534,New York,United States,2021-11-12
+C01535,Customer 1535,Toulouse,France,2022-05-16
+C01536,Customer 1536,Rotterdam,Netherlands,2022-01-23
+C01537,Customer 1537,Amsterdam,Netherlands,2022-10-27
+C01538,Customer 1538,Casablanca,Morocco,2021-10-09
+C01539,Customer 1539,Seattle,United States,2021-06-08
+C01540,Customer 1540,Seville,Spain,2021-05-02
+C01541,Customer 1541,Marseille,France,2021-01-24
+C01542,Customer 1542,New York,United States,2021-10-09
+C01543,Customer 1543,Edinburgh,United Kingdom,2021-06-19
+C01544,Customer 1544,Amsterdam,Netherlands,2022-04-02
+C01545,Customer 1545,Marrakech,Morocco,2021-07-01
+C01546,Customer 1546,Chicago,United States,2021-12-25
+C01547,Customer 1547,Birmingham,United Kingdom,2021-09-25
+C01548,Customer 1548,Seattle,United States,2021-08-10
+ c01549 ,Customer 1549,Los Angeles,United States,2021-11-02
+C01550,Customer 1550,Hamburg,Germany,2022-03-23
+C01551,Customer 1551,Paris,France,2021-09-14
+C01552,Customer 1552,Seattle,United States,2022-03-16
+C01553,Customer 1553,Lyon,France,2022-10-19
+C01554,Customer 1554,Austin,United States,2021-12-18
+C01555,Customer 1555,Casablanca,Morocco,2021-12-08
+C01556,Customer 1556,Seattle,United States,2021-07-29
+C01557,Customer 1557,London,United Kingdom,2022-02-18
+C01558,Customer 1558,Rotterdam,Netherlands,2022-12-27
+C01559,Customer 1559,Rabat,Morocco,2022-05-29
+C01560,Customer 1560,Toronto,Canada,2021-10-09
+C01561,Customer 1561,Madrid,Spain,2022-10-28
+C01562,Customer 1562,Casablanca,Morocco,2022-12-24
+C01563,Customer 1563,Eindhoven,Netherlands,2021-03-29
+C01564,Customer 1564,Toronto,Canada,2021-07-02
+C01565,Customer 1565,Munich,Germany,2021-01-31
+C01566,Customer 1566,Cologne, GERMANY ,2022-11-12
+C01567,Customer 1567,Casablanca,Morocco,2021-04-11
+C01568,Customer 1568,Manchester,United Kingdom,2022-10-10
+C01569,Customer 1569,Los Angeles,United States,2022-08-02
+C01570,Customer 1570,Berlin,Germany,2022-12-16
+C01571,Customer 1571,Cologne,Germany,2021-05-08
+C01572,Customer 1572,Tangier,Morocco,2021-10-05
+C01573,Customer 1573,London,United Kingdom,2022-12-12
+C01574,Customer 1574,Valencia,Spain,2022-09-23
+C01575,Customer 1575,Manchester,United Kingdom,2022-12-18
+C01576,Customer 1576,Toulouse,France,2022-09-10
+C01577,Customer 1577,Valencia,Spain,2021-07-31
+C01578,Customer 1578,Paris,France,2021-02-16
+C01579,Customer 1579,Chicago,United States,2021-05-30
+C01580,Customer 1580,Barcelona,Spain,2022-04-13
+C01581,Customer 1581,Calgary,Canada,2022-02-09
+C01582,Customer 1582,Toulouse,France,2022-02-02
+C01583,Customer 1583,Lyon,France,2021-03-01
+C01584,Customer 1584,Vancouver,Canada,2021-04-21
+C01585,Customer 1585,Manchester,United Kingdom,2022-01-06
+C01586,Customer 1586,Toulouse,France,2021-08-25
+C01587,Customer 1587,Hamburg,Germany,2021-07-06
+C01588,Customer 1588,Austin,United States,2022-09-27
+C01589,Customer 1589,Austin,United States,2022-07-18
+C01590,Customer 1590,New York,United States,2021-04-05
+C01591,Customer 1591,Seattle,United States,2021-10-13
+C01592,Customer 1592,Hamburg,Germany,2022-12-10
+C01593,Customer 1593,Birmingham,United Kingdom,2022-05-22
+C01594,Customer 1594,Utrecht,Netherlands,2021-11-13
+C01595,Customer 1595,Casablanca,Morocco,2022-02-17
+C01596,Customer 1596,Lyon,France,2022-07-17
+C01597,Customer 1597,Toulouse,France,2022-03-28
+C01598,Customer 1598,Eindhoven,Netherlands,2021-08-10
+C01599,Customer 1599,Lyon,France,2022-05-10
+C01600,Customer 1600,London,United Kingdom,2021-05-13
+C01601,Customer 1601,Paris,France,2022-04-26
+C01602,Customer 1602,Amsterdam,Netherlands,2022-12-09
+C01603,Customer 1603,Los Angeles,United States,2022-05-23
+C01604,Customer 1604,Montreal,Canada,2022-10-01
+C01605,Customer 1605,Vancouver,Canada,2021-05-24
+C01606,Customer 1606,Birmingham,United Kingdom,2021-07-01
+C01607,Customer 1607,New York,United States,2021-10-10
+C01608,Customer 1608,Chicago,United States,2021-06-27
+C01609,Customer 1609,Hamburg,Germany,2021-09-19
+C01610,Customer 1610,Calgary,Canada,2021-12-26
+C01611,Customer 1611,Seattle,United States,2021-04-08
+C01612,Customer 1612,Edinburgh,United Kingdom,2022-04-25
+C01613,Customer 1613,Cologne,Germany,2021-09-26
+C01614,Customer 1614,Los Angeles,United States,2021-11-12
+C01615,Customer 1615,Tangier,Morocco,2021-01-24
+C01616,Customer 1616,Lyon,France,2021-10-13
+C01617,Customer 1617,Manchester,United Kingdom,2021-06-03
+C01618,Customer 1618,Los Angeles,United States,2022-12-02
+C01619,Customer 1619,Marrakech,Morocco,2022-12-10
+C01620,Customer 1620,Edinburgh,United Kingdom,2022-07-08
+C01621,Customer 1621,Los Angeles,United States,2022-09-23
+C01622,Customer 1622,Lyon,France,2022-02-23
+C01623,Customer 1623,London,United Kingdom,2022-07-18
+C01624,Customer 1624,Vancouver,Canada,2021-10-18
+C01625,Customer 1625,Seattle,United States,2021-07-12
+C01626,Customer 1626,Vancouver,Canada,2022-02-28
+C01627,Customer 1627,Toulouse,France,2022-02-07
+C01628,Customer 1628,Austin,United States,2022-07-29
+C01629,Customer 1629,Manchester,United Kingdom,2022-03-26
+C01630,Customer 1630,Toronto,Canada,2022-10-13
+C01631,Customer 1631,Paris,France,2022-03-06
+C01632,Customer 1632,Seattle,United States,2022-09-23
+C01633,Customer 1633,Austin,United States,2021-11-23
+C01634,Customer 1634,Manchester,United Kingdom,2022-12-31
+C01635,Customer 1635,Hamburg,Germany,2021-05-01
+C01636,Customer 1636,Amsterdam,Netherlands,2022-02-04
+C01637,Customer 1637,Edinburgh,United Kingdom,2022-07-24
+C01638,Customer 1638,Seattle,United States,2021-07-19
+C01639,Customer 1639,Munich,Germany,2022-06-15
+C01640,Customer 1640,Hamburg,Germany,2022-01-19
+C01641,Customer 1641,Manchester,United Kingdom,2021-02-06
+C01642,Customer 1642,Toulouse,France,2021-09-22
+C01643,Customer 1643,Eindhoven,Netherlands,2021-06-05
+C01644,Customer 1644,Rabat,Morocco,2021-11-01
+C01645,Customer 1645,Edinburgh,United Kingdom,2022-06-22
+C01646,Customer 1646,Seattle,United States,2021-04-25
+C01647,Customer 1647,Rabat,Morocco,2022-02-05
+C01648,Customer 1648,Lyon,France,2021-01-30
+C01649,Customer 1649,Austin,United States,2021-05-30
+C01650,Customer 1650,Calgary,Canada,2021-06-21
+C01651,Customer 1651,Seattle,United States,2021-10-12
+C01652,Customer 1652,Seattle,United States,2022-07-15
+C01653,Customer 1653,Hamburg,Germany,2022-03-04
+C01654,Customer 1654,Chicago,United States,2022-10-03
+C01655,Customer 1655,Utrecht,Netherlands,2021-08-01
+C01656,Customer 1656,Hamburg,Germany,2022-06-26
+C01657,Customer 1657,Rotterdam,Netherlands,2022-09-18
+C01658,Customer 1658,Austin,United States,2022-03-16
+C01659,Customer 1659,Rabat,Morocco,2022-02-14
+C01660,Customer 1660,Manchester,United Kingdom,2022-04-19
+C01661,Customer 1661,Toulouse,France,2022-12-09
+C01662,Customer 1662,Manchester,United Kingdom,2022-07-27
+C01663,Customer 1663,Casablanca,Morocco,2022-05-28
+C01664,Customer 1664,Seattle,United States,2021-08-05
+C01665,Customer 1665,Marrakech,Morocco,2021-02-10
+C01666,Customer 1666,Valencia,Spain,2021-07-17
+C01667,Customer 1667,Birmingham,United Kingdom,2022-05-12
+C01668,Customer 1668,Edinburgh,United Kingdom,2022-04-09
+C01669,Customer 1669,Hamburg,germany,2021-05-16
+C01670,Customer 1670,Toronto,Canada,2022-10-12
+C01671,Customer 1671,Toronto,Canada,2022-07-15
+C01672,Customer 1672,Birmingham,United Kingdom,2022-01-18
+C01673,Customer 1673,,United Kingdom,2021-12-01
+C01674,Customer 1674,Seattle,United States,2022-10-06
+C01675,Customer 1675,Edinburgh,United Kingdom,2022-02-13
+C01676,Customer 1676,Hamburg,Germany,2022-03-22
+C01677,Customer 1677,Austin,United States,2021-11-21
+C01678,Customer 1678,Valencia,Spain,2022-04-08
+C01679,Customer 1679,Toulouse,France,2022-01-22
+C01680,Customer 1680,Cologne,Germany,2021-10-27
+C01681,Customer 1681,London,United Kingdom,2022-01-30
+C01682,Customer 1682,Paris,France,2021-07-16
+C01683,Customer 1683,Amsterdam,Netherlands,2021-08-28
+C01684,Customer 1684,Hamburg,Germany,2021-08-04
+C01685,Customer 1685,New York,United States,2021-06-30
+C01686,Customer 1686,Rabat,Morocco,2021-03-23
+C01687,Customer 1687,Hamburg,Germany,2022-10-14
+C01688,Customer 1688,Tangier,Morocco,2022-04-02
+C01689,Customer 1689,Munich,Germany,2022-09-11
+C01690,Customer 1690,Manchester,United Kingdom,2021-04-24
+C01691,Customer 1691,Vancouver,Canada,2021-11-19
+C01692,Customer 1692,Casablanca,Morocco,2021-08-26
+C01693,Customer 1693,Eindhoven,Netherlands,2022-02-23
+C01694,Customer 1694,Manchester,United Kingdom,2021-11-29
+C01695,Customer 1695,Hamburg,Germany,2021-04-28
+C01696,Customer 1696,Los Angeles,United States,2021-12-01
+C01697,Customer 1697,Chicago,United States,2021-08-20
+C01698,Customer 1698,Tangier,Morocco,2021-10-13
+C01699,Customer 1699,Montreal,Canada,2021-06-22
+C01700,Customer 1700,Seattle,United States,2021-05-02
+C01701,Customer 1701,Edinburgh,United Kingdom,2021-11-25
+C01702,Customer 1702,Montreal,Canada,2022-06-19
+C01703,Customer 1703,Tangier,Morocco,2022-09-08
+C01704,Customer 1704,Casablanca,Morocco,2021-12-22
+C01705,Customer 1705,Valencia,Spain,2022-07-22
+C01706,Customer 1706,Calgary,canada,2022-12-18
+C01707,Customer 1707,Eindhoven,Netherlands,2021-01-16
+C01708,Customer 1708,Marrakech,Morocco,2021-10-31
+C01709,Customer 1709,Berlin,Germany,2022-02-19
+C01710,Customer 1710,Marrakech,Morocco,2022-10-10
+C01711,Customer 1711,Toronto,Canada,2022-01-13
+C01712,Customer 1712,Munich,Germany,2021-02-09
+C01713,Customer 1713,Toronto,Canada,2022-11-02
+C01714,Customer 1714,Berlin,Germany,2021-05-25
+C01715,Customer 1715,Birmingham,United Kingdom,2022-10-15
+C01716,Customer 1716,Rabat,Morocco,2021-11-19
+C01717,Customer 1717,Seattle,United States,2021-05-21
+C01718,Customer 1718,New York,United States,2021-11-04
+C01719,Customer 1719,Seattle,United States,2021-11-28
+C01720,Customer 1720,Casablanca,Morocco,2021-09-03
+C01721,Customer 1721,London,United Kingdom,2022-03-26
+C01722,Customer 1722,Edinburgh,United Kingdom,2022-11-26
+C01723,Customer 1723,Austin,United States,2022-11-19
+C01724,Customer 1724,Toronto,Canada,2021-11-06
+C01725,Customer 1725,Birmingham,United Kingdom,2022-07-05
+C01726,Customer 1726,Munich,Germany,2021-10-02
+C01727,Customer 1727,Chicago,United States,2021-08-23
+C01728,Customer 1728,Manchester,United Kingdom,2022-07-21
+C01729,Customer 1729,Los Angeles,United States,2022-08-31
+C01730,Customer 1730,Seattle,United States,2021-04-11
+C01731,Customer 1731,Seville,Spain,2022-09-24
+C01732,Customer 1732,Cologne, GERMANY ,2021-07-22
+C01733,Customer 1733,New York,United States,2021-05-28
+C01734,Customer 1734,Valencia,Spain,2021-09-10
+C01735,Customer 1735,Birmingham,United Kingdom,2022-11-07
+C01736,Customer 1736,Birmingham,United Kingdom,2022-07-09
+C01737,Customer 1737,Los Angeles,United States,2022-11-14
+C01738,Customer 1738,Rabat,Morocco,2021-12-01
+C01739,Customer 1739,Amsterdam,Netherlands,2022-06-16
+C01740,Customer 1740,Paris,france,2021-05-28
+C01741,Customer 1741,Valencia,Spain,2021-09-03
+C01742,Customer 1742,London,United Kingdom,not_a_date
+C01743,Customer 1743,Toronto,Canada,2022-05-05
+C01744,Customer 1744,Hamburg,Germany,2022-01-21
+C01745,Customer 1745,Montreal,Canada,2021-05-23
+C01746,Customer 1746,Austin,United States,2022-07-20
+C01747,Customer 1747,Los Angeles,United States,2021-05-10
+C01748,Customer 1748,Toulouse,France,2022-09-24
+C01749,Customer 1749,Cologne,Germany,2021-11-15
+C01750,Customer 1750,New York,United States,2022-03-26
+C01751,Customer 1751,Chicago,United States,2021-02-23
+C01752,Customer 1752,Birmingham,United Kingdom,2021-01-01
+C01753,Customer 1753,Seattle,United States,2022-07-23
+C01754,Customer 1754,Calgary,Canada,2021-10-19
+C01755,Customer 1755,Cologne,Germany,2021-04-08
+C01756,Customer 1756,Birmingham,United Kingdom,2022-05-15
+C01757,Customer 1757,Rabat,Morocco,2021-01-16
+C01758,Customer 1758,Toulouse,France,2022-03-14
+C01759,Customer 1759,London,United Kingdom,2022-03-11
+C01760,Customer 1760,Birmingham,United Kingdom,2021-12-30
+C01761,Customer 1761,Calgary,Canada,2021-03-08
+C01762,Customer 1762,Toronto,Canada,2021-12-05
+C01763,Customer 1763,Hamburg,Germany,2021-01-03
+C01764,Customer 1764,Berlin,Germany,2022-04-20
+C01765,Customer 1765,Vancouver,Canada,2022-12-27
+C01766,Customer 1766,Rabat,Morocco,2022-01-12
+C01767,Customer 1767,Cologne,Germany,2021-04-09
+C01768,Customer 1768,New York,United States,2021-11-18
+C01769,Customer 1769,Seville,Spain,2022-02-17
+C01770,Customer 1770,New York,United States,2022-01-19
+C01771,Customer 1771,Austin,United States,2021-03-23
+C01772,Customer 1772,Rotterdam,Netherlands,2022-04-21
+C01773,Customer 1773,Casablanca,Morocco,2021-07-19
+C01774,Customer 1774,Marseille,France,2022-05-21
+C01775,Customer 1775,Cologne,Germany,2022-01-28
+C01776,Customer 1776,Austin,United States,2022-04-09
+C01777,Customer 1777,Chicago,United States,2022-03-11
+C01778,Customer 1778,Montreal,Canada,2022-12-06
+C01779,Customer 1779,Rotterdam,Netherlands,2021-03-08
+C01780,Customer 1780,Lyon,France,2022-05-14
+C01781,Customer 1781,Utrecht,Netherlands,2021-11-02
+C01782,Customer 1782,Edinburgh,United Kingdom,2022-02-23
+C01783,Customer 1783,Barcelona,Spain,2022-05-26
+C01784,Customer 1784,New York,United States,2021-06-29
+C01785,Customer 1785,Munich,Germany,2022-06-04
+C01786,Customer 1786,Lyon,France,2021-05-25
+C01787,Customer 1787,Hamburg,Germany,2022-09-15
+C01788,Customer 1788,Tangier,Morocco,2021-12-18
+C01789,Customer 1789,,France,2021-04-14
+C01790,Customer 1790,Vancouver,Canada,2022-12-18
+C01791,Customer 1791,Seattle,United States,2021-01-05
+C01792,Customer 1792,New York,,2022-11-09
+C01793,Customer 1793,Paris,France,2021-03-21
+C01794,Customer 1794,Austin,United States,2021-12-02
+C01795,Customer 1795,Austin,United States,2021-02-25
+C01796,Customer 1796,Seattle,United States,2022-09-22
+C01797,Customer 1797,Paris,France,2021-10-03
+C01798,Customer 1798,New York, united states ,2022-12-21
+C01799,Customer 1799,Cologne,Germany,2022-11-26
+C01800,Customer 1800,Hamburg,Germany,2022-06-14
+C01801,Customer 1801,Paris,France,2022-05-11
+C01802,Customer 1802,Lyon,France,2022-08-19
+C01803,Customer 1803,Marrakech,Morocco,2022-02-18
+C01804,Customer 1804,Casablanca,Morocco,2021-06-12
+C01805,Customer 1805,Paris,France,2021-07-09
+C01806,Customer 1806,Vancouver,Canada,2021-06-12
+C01807,Customer 1807,Hamburg,Germany,2021-04-24
+C01808,Customer 1808,Seattle,United States,2021-06-08
+C01809,Customer 1809,Berlin,Germany,2022-11-09
+C01810,Customer 1810,Edinburgh,United Kingdom,2022-03-22
+C01811,Customer 1811,Valencia,Spain,2021-02-15
+C01812,Customer 1812,Madrid,Spain,2021-01-06
+C01813,Customer 1813,Seattle,United States,2021-01-23
+C01814,Customer 1814,Tangier,Morocco,2021-10-19
+C01815,Customer 1815,,United States,2021-02-07
+C01816,Customer 1816,Toulouse,France,2022-06-15
+C01817,Customer 1817,,Canada,2022-05-30
+C01818,Customer 1818,Austin,United States,2022-05-20
+C01819,Customer 1819,Birmingham,United Kingdom,2022-11-08
+C01820,Customer 1820,Edinburgh,United Kingdom,2021-08-28
+C01821,Customer 1821,Birmingham,United Kingdom,2021-04-20
+C01822,Customer 1822,New York,United States,31/13/2022
+C01823,Customer 1823,Marrakech,Morocco,
+C01824,Customer 1824,Toulouse,France,2022-05-21
+C01825,Customer 1825,Los Angeles,United States,2021-12-17
+C01826,Customer 1826,Toronto,Canada,2021-03-30
+C01827,Customer 1827,Tangier,Morocco,2022-06-17
+C01828,Customer 1828,New York,United States,2021-09-21
+C01829,Customer 1829,Los Angeles,United States,2021-12-12
+C01830,Customer 1830,Munich,Germany,2021-05-29
+C01831,Customer 1831,Austin,United States,2022-03-16
+C01832,Customer 1832,Barcelona,Spain,2021-05-31
+C01833,Customer 1833,Hamburg,Germany,2022-05-24
+C01834,Customer 1834,Amsterdam,Netherlands,2021-05-27
+C01835,Customer 1835,Cologne,Germany,2022-01-02
+C01836,Customer 1836,Manchester,United Kingdom,2021-12-11
+C01837,Customer 1837,Toronto,Canada,2022-03-16
+C01838,Customer 1838,Utrecht,Netherlands,2021-09-25
+C01839,Customer 1839,Marseille,France,2022-11-27
+C01840,Customer 1840,Lyon,France,2021-09-27
+C01841,Customer 1841,New York,United States,2022-12-12
+C01842,Customer 1842,London,United Kingdom,2022-01-05
+C01843,Customer 1843,Rabat,Morocco,2021-02-11
+C01844,Customer 1844,Utrecht,Netherlands,2022-05-01
+C01845,Customer 1845,Austin,United States,2022-03-17
+C01846,Customer 1846,Amsterdam,Netherlands,2022-11-08
+C01847,Customer 1847,Berlin,Germany,2021-11-16
+C01848,Customer 1848,Toulouse,France,2022-09-02
+C01849,Customer 1849,Austin,United States,2021-01-19
+C01850,Customer 1850,Montreal,Canada,2021-11-14
+C01851,Customer 1851,London,United Kingdom,2022-05-16
+C01852,Customer 1852,Hamburg,Germany,2021-07-20
+C01853,Customer 1853,Chicago,United States,2022-06-03
+C01854,Customer 1854,Calgary,Canada,2021-06-15
+C01855,Customer 1855,Seattle,United States,2021-06-10
+C01856,Customer 1856,Austin,United States,2022-01-02
+C01857,Customer 1857,Barcelona,Spain,2021-05-25
+C01858,Customer 1858,Eindhoven,Netherlands,2022-02-14
+C01859,Customer 1859,Manchester,United Kingdom,2021-12-03
+C01860,Customer 1860,New York,United States,2021-06-19
+C01861,Customer 1861,Rabat,Morocco,2022-03-06
+C01862,Customer 1862,Toronto,Canada,2021-08-20
+C01863,Customer 1863,Seattle,United States,2021-11-06
+C01864,Customer 1864,Barcelona,Spain,2021-08-15
+C01865,Customer 1865,Barcelona,Spain,2021-05-15
+C01866,Customer 1866,Rabat,Morocco,2021-03-06
+C01867,Customer 1867,Marrakech,Morocco,2021-10-07
+C01868,Customer 1868,Madrid,Spain,2021-08-13
+C01869,Customer 1869,Amsterdam,Netherlands,2021-03-03
+C01870,Customer 1870,Paris,France,2022-07-12
+C01871,Customer 1871,Seattle,United States,2022-06-21
+C01872,Customer 1872,Tangier,Morocco,2021-12-08
+C01873,Customer 1873,Rabat,Morocco,2022-07-16
+C01874,Customer 1874,Los Angeles,,2022-02-18
+C01875,Customer 1875,Madrid,Spain,2022-08-18
+C01876,Customer 1876,Seville,Spain,2022-07-03
+C01877,Customer 1877,Toulouse,France,2022-03-28
+C01878,Customer 1878,New York,United States,2022-03-25
+C01879,Customer 1879,Montreal,Canada,2021-04-05
+C01880,Customer 1880,Valencia,Spain,2022-03-06
+C01881,Customer 1881,Amsterdam,Netherlands,2022-09-15
+C01882,Customer 1882,Berlin,Germany,2021-06-08
+C01883,Customer 1883,Calgary,Canada,2022-01-07
+C01884,Customer 1884,Munich,Germany,2022-03-30
+C01885,Customer 1885,Vancouver,Canada,2021-04-04
+C01886,Customer 1886,Berlin,Germany,2022-08-01
+C01887,Customer 1887,Marseille,France,2022-05-17
+C01888,Customer 1888,Seville,Spain,2021-11-08
+C01889,Customer 1889,Vancouver,Canada,2021-02-08
+C01890,Customer 1890,Valencia,Spain,2021-06-04
+C01891,Customer 1891,London,United Kingdom,2021-12-15
+C01892,Customer 1892,,United Kingdom,2021-04-23
+C01893,Customer 1893,London,United Kingdom,2021-09-30
+C01894,Customer 1894,Toulouse,France,2022-04-14
+C01895,Customer 1895,Chicago,United States,2021-04-14
+C01896,Customer 1896,Barcelona,Spain,2022-03-30
+C01897,Customer 1897,New York,United States,2021-09-01
+C01898,Customer 1898,Chicago,United States,2022-05-09
+C01899,Customer 1899,Vancouver,Canada,2021-06-22
+C01900,Customer 1900,Utrecht,Netherlands,2021-07-09
+C01901,Customer 1901,Rotterdam,Netherlands,2021-05-27
+C01902,Customer 1902,Austin,United States,2022-01-14
+C01903,Customer 1903,Amsterdam,Netherlands,2022-07-17
+C01904,Customer 1904,Chicago,United States,2021-03-15
+C01905,Customer 1905,Marseille,France,2022-04-25
+C01906,Customer 1906,Birmingham,United Kingdom,2021-09-04
+C01907,Customer 1907,Vancouver,Canada,2021-01-06
+C01908,Customer 1908,Montreal,Canada,2022-07-26
+C01909,Customer 1909, seattle ,United States,2021-05-04
+C01910,Customer 1910,Tangier,Morocco,2021-02-22
+C01911,Customer 1911,Seattle,United States,2022-04-08
+C01912,Customer 1912,Barcelona,Spain,2022-05-14
+C01913,Customer 1913,Barcelona,Spain,2021-06-27
+C01914,Customer 1914,Paris,France,2022-04-06
+C01915,Customer 1915,Hamburg,Germany,2021-06-04
+C01916,Customer 1916,Munich,Germany,2021-01-23
+C01917,Customer 1917,Vancouver,Canada,2022-11-11
+C01918,Customer 1918,Vancouver,Canada,2021-10-28
+C01919,Customer 1919,Tangier,Morocco,2021-04-26
+C01920,Customer 1920,Seville,Spain,2022-04-01
+C01921,Customer 1921,Marrakech,Morocco,2022-03-20
+C01922,Customer 1922,Seattle,United States,2022-10-03
+C01923,Customer 1923,Seville,Spain,2022-05-24
+C01924,Customer 1924,Lyon,France,2022-04-21
+C01925,Customer 1925,Munich,Germany,2021-01-14
+C01926,Customer 1926,Montreal,Canada,2022-04-06
+C01927,Customer 1927,Munich,Germany,2022-08-16
+C01928,Customer 1928,Hamburg,Germany,2022-11-27
+C01929,Customer 1929,Toulouse,France,2022-03-28
+C01930,Customer 1930,Calgary,Canada,2021-01-28
+C01931,Customer 1931,Toronto,Canada,2022-02-13
+C01932,Customer 1932,Eindhoven,Netherlands,2022-03-19
+C01933,Customer 1933,Rotterdam,Netherlands,2021-02-17
+C01934,Customer 1934,Munich,Germany,2022-10-26
+C01935,Customer 1935,Toronto,Canada,2021-07-20
+C01936,Customer 1936,Rabat,Morocco,2021-02-23
+C01937,Customer 1937,Los Angeles,United States,2021-03-29
+C01938,Customer 1938,Seville,Spain,2021-02-10
+C01939,Customer 1939,London,United Kingdom,2022-03-13
+C01940,Customer 1940,Edinburgh,United Kingdom,2022-08-07
+C01941,Customer 1941,London,United Kingdom,2022-07-26
+C01942,Customer 1942,Utrecht,Netherlands,2021-03-30
+C01943,Customer 1943,Barcelona,Spain,2022-04-28
+C01944,Customer 1944,Berlin,Germany,2022-09-18
+C01945,Customer 1945,Marrakech,Morocco,2021-09-29
+C01946,Customer 1946,Edinburgh,United Kingdom,2021-03-20
+C01947,Customer 1947,Austin,United States,2022-02-04
+C01948,Customer 1948,Madrid,Spain,2021-01-28
+C01949,Customer 1949,Calgary,Canada,2022-10-31
+C01950,Customer 1950,Montreal,Canada,2022-09-28
+C01951,Customer 1951,Cologne,Germany,2021-07-17
+C01952,Customer 1952,Marseille,France,2021-11-10
+C01953,Customer 1953,Seville,Spain,2022-07-02
+C01954,Customer 1954,Montreal,Canada,2021-09-22
+C01955,Customer 1955,Edinburgh,United Kingdom,2021-06-02
+C01956,Customer 1956,Rotterdam,Netherlands,2021-05-23
+C01957,Customer 1957,Chicago,United States,2022-12-24
+C01958,Customer 1958,Lyon,France,2021-04-21
+C01959,Customer 1959,Seville,Spain,2022-12-17
+C01960,Customer 1960,Birmingham,United Kingdom,2021-04-17
+C01961,Customer 1961,Berlin,Germany,2022-07-31
+C01962,Customer 1962,Lyon,France,2022-05-12
+C01963,Customer 1963,Manchester,United Kingdom,2022-02-04
+C01964,Customer 1964,New York,United States,2021-10-20
+C01965,Customer 1965,Valencia,Spain,2022-03-12
+C01966,Customer 1966,Cologne,Germany,2022-10-14
+C01967,Customer 1967,Cologne,Germany,2022-11-23
+C01968,Customer 1968,Montreal,Canada,2022-02-17
+C01969,Customer 1969,Rabat,Morocco,2022-10-22
+C01970,Customer 1970,Austin,United States,2021-10-19
+C01971,Customer 1971,Marrakech,Morocco,2022-12-13
+C01972,Customer 1972,Munich,Germany,2022-09-17
+C01973,Customer 1973,Tangier,Morocco,2022-08-30
+C01974,Customer 1974,Los Angeles,United States,2022-04-05
+C01975,Customer 1975,London,United Kingdom,2021-06-26
+C01976,Customer 1976, tangier ,Morocco,2021-03-10
+C01977,Customer 1977,Barcelona,Spain,2021-08-04
+C01978,Customer 1978,Utrecht,Netherlands,2021-09-07
+C01979,Customer 1979,Tangier,Morocco,2022-03-12
+C01980,Customer 1980,Manchester,United Kingdom,2022-06-20
+C01981,Customer 1981,Austin,United States,2022-08-30
+C01982,Customer 1982,Lyon,France,2022-02-11
+C01983,Customer 1983,Utrecht,Netherlands,2021-04-15
+C01984,Customer 1984,Austin,United States,2021-11-08
+C01985,Customer 1985,Birmingham,United Kingdom,2021-05-28
+C01986,Customer 1986,Munich,Germany,2022-06-04
+C01987,Customer 1987,Chicago,United States,2022-08-02
+C01988,Customer 1988,Munich,Germany,2021-11-17
+C01989,Customer 1989,Calgary,Canada,2021-12-16
+C01990,Customer 1990,Edinburgh,United Kingdom,2022-09-15
+C01991,Customer 1991,Marseille,France,2022-01-12
+C01992,Customer 1992,Paris,France,2022-08-15
+C01993,Customer 1993,Rabat,Morocco,2021-12-09
+C01994,Customer 1994,Rabat,Morocco,2021-07-23
+C01995,Customer 1995,Tangier,Morocco,2022-06-15
+C01996,Customer 1996,Toronto,Canada,2021-02-20
+C01997,Customer 1997,Marseille,France,2021-08-31
+C01998,Customer 1998,Rabat,Morocco,2021-07-12
+C01999,Customer 1999,Edinburgh,United Kingdom,2021-06-05
+C02000,Customer 2000,Rabat,Morocco,2022-08-09
+C02001,Customer 2001,Edinburgh,United Kingdom,2022-07-21
+C02002,Customer 2002,Hamburg,Germany,2022-03-04
+C02003,Customer 2003,Rabat,Morocco,2022-01-08
+C02004,Customer 2004,Utrecht,Netherlands,2021-10-15
+C02005,Customer 2005, new york ,United States,2022-05-07
+C02006,Customer 2006,Austin,United States,2022-11-28
+C02007,Customer 2007,Los Angeles,United States,2021-10-20
+C02008,Customer 2008,Marseille,France,2021-04-23
+C02009,Customer 2009,Madrid,Spain,2022-10-25
+C02010,Customer 2010,Seville,Spain,2021-01-21
+C02011,Customer 2011,Marseille,France,2021-11-02
+C02012,Customer 2012,Toronto,Canada,2021-02-01
+C02013,Customer 2013,Toulouse,France,2022-01-19
+C02014,Customer 2014,New York,United States,2022-05-30
+C02015,Customer 2015,Toulouse,France,2022-10-28
+C02016,Customer 2016,Seattle,United States,2022-12-31
+C02017,Customer 2017,Lyon,France,2021-12-12
+C02018,Customer 2018,Rabat,Morocco,2022-07-29
+C02019,Customer 2019,Chicago,United States,2022-10-26
+C02020,Customer 2020,Chicago,United States,2022-09-27
+C02021,Customer 2021,New York,United States,2021-07-05
+C02022,Customer 2022,Manchester,United Kingdom,2021-10-11
+C02023,Customer 2023,London,United Kingdom,2021-07-08
+C02024,Customer 2024,Madrid,Spain,2022-10-17
+C02025,Customer 2025, london ,United Kingdom,2022-09-27
+C02026,Customer 2026,New York,United States,2022-05-09
+C02027,Customer 2027,Seattle,United States,2021-07-11
+C02028,Customer 2028,Edinburgh,United Kingdom,2021-03-29
+C02029,Customer 2029,Edinburgh,united kingdom,2022-05-29
+C02030,Customer 2030,Munich,Germany,2022-11-17
+C02031,Customer 2031,London,United Kingdom,2021-08-21
+C02032,Customer 2032,Eindhoven,Netherlands,2022-04-11
+C02033,Customer 2033,Rotterdam,Netherlands,2022-04-28
+C02034,Customer 2034,Berlin,Germany,2021-04-10
+C02035,Customer 2035,Manchester,United Kingdom,2021-03-15
+C02036,Customer 2036,Valencia,Spain,2022-05-26
+C02037,Customer 2037,Rabat,Morocco,2022-05-12
+C02038,Customer 2038,Seattle,United States,2021-03-03
+C02039,Customer 2039,Marseille,France,2022-08-16
+C02040,Customer 2040,London,United Kingdom,2021-05-24
+C02041,Customer 2041,Berlin,Germany,2022-05-24
+C02042,Customer 2042,Tangier,Morocco,2021-07-08
+C02043,Customer 2043,Toulouse,France,2021-11-17
+C02044,Customer 2044,Lyon,France,2022-08-19
+C02045,Customer 2045,Chicago,United States,2022-02-23
+C02046,Customer 2046,London,United Kingdom,2022-10-11
+ c02047 ,Customer 2047,Chicago,United States,2022-10-06
+C02048,Customer 2048,New York,United States,2022-11-17
+C02049,Customer 2049,Calgary,Canada,2021-07-28
+C02050,Customer 2050,Seville,Spain,2021-04-25
+C02051,Customer 2051,Austin,United States,2021-09-21
+C02052,Customer 2052,Barcelona,Spain,2021-01-18
+C02053,Customer 2053,Marseille,France,2021-09-14
+C02054,Customer 2054,Chicago,United States,2022-09-11
+C02055,Customer 2055,Toronto,Canada,2021-11-28
+C02056,Customer 2056,Chicago,United States,2022-10-29
+C02057,Customer 2057,Seville,Spain,2022-04-06
+C02058,Customer 2058,Hamburg,Germany,2021-12-19
+C02059,Customer 2059,Los Angeles,United States,2022-01-26
+C02060,Customer 2060,Barcelona,Spain,2022-12-21
+C02061,Customer 2061,Berlin,Germany,2022-08-28
+C02062,Customer 2062,London,United Kingdom,2022-05-03
+C02063,Customer 2063,London,United Kingdom,2021-08-01
+C02064,Customer 2064,Marrakech,Morocco,2021-11-01
+C02065,Customer 2065,Marrakech,Morocco,2021-05-11
+C02066,Customer 2066,Rabat,Morocco,2021-04-21
+C02067,Customer 2067,Lyon,France,2021-08-31
+C02068,Customer 2068,Calgary,Canada,2022-11-17
+C02069,Customer 2069,Hamburg,Germany,2021-04-13
+C02070,Customer 2070,Seville,Spain,2021-01-03
+C02071,Customer 2071,Marrakech,Morocco,2021-04-26
+C02072,Customer 2072,Seville,Spain,2021-08-07
+C02073,Customer 2073,Munich,Germany,2022-05-27
+C02074,Customer 2074,Calgary,Canada,2021-03-13
+C02075,Customer 2075,Marseille,France,2021-11-17
+C02076,Customer 2076,Berlin,Germany,2022-07-18
+C02077,Customer 2077,Austin,United States,2021-03-16
+C02078,Customer 2078,Montreal,Canada,2022-09-07
+C02079,Customer 2079,Manchester,United Kingdom,2021-12-05
+C02080,Customer 2080,Amsterdam,Netherlands,2022-09-25
+C02081,Customer 2081,Los Angeles,United States,2022-05-30
+C02082,Customer 2082,London,United Kingdom,2021-12-13
+C02083,Customer 2083,Paris,France,2021-07-03
+C02084,Customer 2084,Tangier,Morocco,2021-04-20
+C02085,Customer 2085,Munich,Germany,2021-09-18
+C02086,Customer 2086,Tangier,Morocco,2021-02-28
+C02087,Customer 2087,Casablanca,Morocco,2022-01-24
+C02088,Customer 2088,Chicago,United States,2021-09-21
+C02089,Customer 2089,New York,United States,2022-02-25
+C02090,Customer 2090,London,United Kingdom,2022-07-05
+C02091,Customer 2091,Rabat,Morocco,2021-09-09
+C02092,Customer 2092,Marseille,France,2021-04-20
+C02093,Customer 2093,Los Angeles,United States,2022-07-12
+C02094,Customer 2094,Barcelona,Spain,2022-10-20
+C02095,Customer 2095,Calgary,Canada,2022-06-14
+C02096,Customer 2096,Toronto,Canada,2022-10-13
+C02097,Customer 2097,Barcelona,Spain,2021-01-18
+C02098,Customer 2098,Eindhoven,Netherlands,2022-05-13
+C02099,Customer 2099,London,United Kingdom,2021-05-15
+C02100,Customer 2100,Manchester,United Kingdom,2022-03-15
+C02101,Customer 2101,Utrecht,Netherlands,2021-06-22
+C02102,Customer 2102,Toronto,Canada,2021-06-30
+C02103,Customer 2103,Austin,United States,2022-11-13
+C02104,Customer 2104,Paris,France,2022-11-10
+C02105,Customer 2105,Lyon,France,2022-03-13
+C02106,Customer 2106,London,United Kingdom,2021-01-10
+C02107,Customer 2107,Amsterdam,Netherlands,2021-07-28
+C02108,Customer 2108,Calgary,Canada,2022-05-11
+C02109,Customer 2109,Vancouver,Canada,2022-09-30
+C02110,Customer 2110,Munich,Germany,2022-10-21
+C02111,Customer 2111,Los Angeles,United States,2022-03-04
+C02112,Customer 2112,Montreal,Canada,2021-09-15
+C02113,Customer 2113,Marseille,France,2021-09-04
+C02114,Customer 2114,London,United Kingdom,2022-03-03
+C02115,Customer 2115,Madrid,Spain,2021-01-07
+C02116,Customer 2116,Paris,France,2022-05-04
+C02117,Customer 2117,Hamburg,Germany,2021-06-14
+C02118,Customer 2118,Marrakech,Morocco,2022-10-28
+C02119,Customer 2119,Los Angeles,United States,2021-05-01
+C02120,Customer 2120,Tangier,Morocco,2022-07-02
+C02121,Customer 2121,Hamburg,Germany,2022-05-24
+C02122,Customer 2122,Los Angeles,United States,2021-08-11
+C02123,Customer 2123,Marrakech,Morocco,2021-03-29
+C02124,Customer 2124,Chicago,usa,2021-01-04
+C02125,Customer 2125,Edinburgh,United Kingdom,2022-01-23
+C02126,Customer 2126,New York,United States,2021-12-26
+C02127,Customer 2127,Edinburgh,United Kingdom,2022-09-29
+C02128,Customer 2128,Berlin,Germany,2021-08-02
+C02129,Customer 2129,Calgary,Canada,2021-05-29
+C02130,Customer 2130,Los Angeles,United States,2021-10-24
+C02131,Customer 2131,Vancouver,Canada,2022-02-01
+C02132,Customer 2132,Toronto,Canada,2022-09-16
+C02133,Customer 2133,Chicago,United States,2021-03-13
+C02134,Customer 2134,Seattle,United States,2022-01-24
+C02135,Customer 2135,Tangier,Morocco,2022-09-07
+C02136,Customer 2136,Marrakech,Morocco,2021-01-25
+ c02137 ,Customer 2137,Calgary,Canada,2022-12-13
+C02138,Customer 2138,Seattle,United States,2022-03-24
+C02139,Customer 2139,Rabat,Morocco,2022-11-01
+C02140,Customer 2140,Seville,Spain,2021-03-11
+C02141,Customer 2141,Manchester,United Kingdom,2022-11-15
+C02142,Customer 2142,New York,United States,2021-08-12
+C02143,Customer 2143,Los Angeles,United States,2021-07-31
+C02144,Customer 2144,Austin,United States,2022-05-16
+C02145,Customer 2145,Seattle,United States,2022-12-28
+C02146,Customer 2146,Marseille,France,2022-01-23
+C02147,Customer 2147,Utrecht,Netherlands,2021-02-05
+C02148,Customer 2148,Birmingham,United Kingdom,2021-06-04
+C02149,Customer 2149,Casablanca,Morocco,2022-09-22
+C02150,Customer 2150,Vancouver,Canada,2021-01-20
+C02151,Customer 2151,Berlin,Germany,2021-07-10
+C02152,Customer 2152,Los Angeles,United States,2021-09-13
+C02153,Customer 2153,Vancouver,Canada,2022-05-25
+C02154,Customer 2154,Birmingham,United Kingdom,2021-07-16
+C02155,Customer 2155,Toronto,Canada,2021-10-02
+C02156,Customer 2156,New York,United States,2022-05-28
+C02157,Customer 2157,Toronto,Canada,2022-07-13
+C02158,Customer 2158,Austin,United States,2022-08-12
+C02159,Customer 2159,Seville,spain,2021-06-25
+C02160,Customer 2160,Berlin,Germany,2021-03-04
+C02161,Customer 2161,Montreal,Canada,2022-09-28
+C02162,Customer 2162,,Canada,2022-04-26
+C02163,Customer 2163,Rotterdam,Netherlands,2022-01-04
+C02164,Customer 2164,Eindhoven,Netherlands,2022-02-04
+C02165,Customer 2165,Toronto,Canada,2021-12-11
+C02166,Customer 2166,Calgary,Canada,2022-10-04
+C02167,Customer 2167,Seattle,United States,2021-02-07
+C02168,Customer 2168,Seattle,United States,2021-10-16
+C02169,Customer 2169,Austin,United States,2022-08-30
+C02170,Customer 2170,Madrid,Spain,2021-10-07
+C02171,Customer 2171,Cologne,Germany,2022-10-01
+C02172,Customer 2172,Birmingham,United Kingdom,2021-01-25
+C02173,Customer 2173,Toulouse,France,2021-09-20
+C02174,Customer 2174,Rabat,Morocco,2021-04-29
+C02175,Customer 2175,Manchester,United Kingdom,2021-12-24
+C02176,Customer 2176,Chicago,United States,2021-02-12
+C02177,Customer 2177,Edinburgh,United Kingdom,2021-08-24
+C02178,Customer 2178,New York,United States,2022-05-07
+C02179,Customer 2179,Eindhoven,Netherlands,2021-11-21
+C02180,Customer 2180,Munich,Germany,2022-09-25
+C02181,Customer 2181,Montreal,Canada,2021-07-19
+C02182,Customer 2182,Seville,Spain,2021-08-11
+C02183,Customer 2183,Montreal,Canada,2022-12-25
+C02184,Customer 2184,Austin,United States,2022-05-17
+C02185,Customer 2185,Eindhoven,Netherlands,2022-09-09
+C02186,Customer 2186,Chicago,United States,2021-10-20
+C02187,Customer 2187,Paris,France,2022-05-01
+C02188,Customer 2188,Edinburgh,United Kingdom,2022-07-05
+C02189,Customer 2189,New York,United States,2021-01-03
+C02190,Customer 2190,Cologne,Germany,2022-01-05
+C02191,Customer 2191,Toronto,Canada,2021-06-04
+C02192,Customer 2192,Seville,Spain,2021-11-13
+C02193,Customer 2193,Montreal,Canada,2021-11-01
+C02194,Customer 2194,New York,United States,2022-07-23
+C02195,Customer 2195,Seville,Spain,2021-10-18
+C02196,Customer 2196,New York,United States,2021-12-20
+C02197,Customer 2197,Seattle,United States,2021-06-24
+C02198,Customer 2198,Paris,France,2022-10-04
+C02199,Customer 2199,Utrecht,Netherlands,2021-09-20
+C02200,Customer 2200,Casablanca,Morocco,2022-09-01
+C02201,Customer 2201,Marrakech,Morocco,2022-06-21
+C02202,Customer 2202,Calgary,Canada,2022-09-17
+C02203,Customer 2203,Valencia,Spain,2021-06-25
+C02204,Customer 2204,Toronto,Canada,2022-03-31
+C02205,Customer 2205,Tangier,Morocco,2021-12-04
+C02206,Customer 2206,Marseille,France,2022-12-29
+C02207,Customer 2207,Montreal,Canada,2021-08-10
+C02208,Customer 2208,Valencia,Spain,2022-10-04
+C02209,Customer 2209,Los Angeles,United States,2022-01-19
+C02210,Customer 2210,Rabat,Morocco,2021-04-20
+C02211,Customer 2211,Austin,United States,2022-06-18
+C02212,Customer 2212,Seville,Spain,2021-12-04
+C02213,Customer 2213,Valencia,Spain,2021-01-11
+C02214,Customer 2214,Los Angeles,United States,2022-07-30
+C02215,Customer 2215,Casablanca,Morocco,2022-11-03
+C02216,Customer 2216,Barcelona,Spain,2022-01-12
+C02217,Customer 2217,Austin,United States,2022-06-24
+C02218,Customer 2218,London,United Kingdom,2021-06-11
+C02219,Customer 2219,Birmingham,United Kingdom,2021-07-04
+C02220,Customer 2220,Tangier,Morocco,2021-03-19
+C02221,Customer 2221,Casablanca,Morocco,2021-09-17
+C02222,Customer 2222,Eindhoven,Netherlands,2021-04-28
+C02223,Customer 2223,Marseille,France,2022-04-20
+C02224,Customer 2224,Seattle,United States,2021-02-12
+C02225,Customer 2225,Austin,United States,2022-02-17
+C02226,Customer 2226,Lyon,France,2021-12-28
+C02227,Customer 2227,Toulouse,France,2021-09-24
+C02228,Customer 2228,Los Angeles,United States,2022-12-17
+C02229,Customer 2229,Seattle,United States,2022-11-25
+C02230,Customer 2230, toulouse ,France,2022-10-27
+C02231,Customer 2231,Seattle,United States,2021-02-14
+C02232,Customer 2232,London,United Kingdom,2022-08-09
+C02233,Customer 2233,Austin,United States,2021-04-06
+C02234,Customer 2234,Seattle,United States,2022-08-18
+C02235,Customer 2235,Berlin,Germany,2021-03-25
+C02236,Customer 2236,Los Angeles,United States,2021-08-03
+C02237,Customer 2237,Birmingham,United Kingdom,2022-01-29
+C02238,Customer 2238,Marrakech,Morocco,2022-09-21
+C02239,Customer 2239,Seattle,United States,2022-05-19
+C02240,Customer 2240,Cologne,Germany,2021-08-27
+C02241,Customer 2241,Munich,Germany,2021-10-07
+C02242,Customer 2242,Madrid,Spain,2021-08-11
+C02243,Customer 2243,Lyon,France,2021-04-30
+C02244,Customer 2244,Marrakech,Morocco,2022-02-13
+C02245,Customer 2245,Valencia,Spain,2021-02-07
+C02246,Customer 2246,Seville,Spain,2021-06-10
+C02247,Customer 2247,Rabat,Morocco,2022-12-21
+C02248,Customer 2248,Chicago,United States,2021-10-28
+C02249,Customer 2249,Amsterdam,Netherlands,2022-08-15
+C02250,Customer 2250,Montreal,Canada,2021-05-01
+C02251,Customer 2251,Casablanca,Morocco,2021-10-22
+C02252,Customer 2252,Vancouver,Canada,2021-03-01
+C02253,Customer 2253,Hamburg,Germany,2022-11-08
+C02254,Customer 2254,Marrakech,Morocco,2021-04-10
+C02255,Customer 2255,Austin,United States,2021-07-11
+C02256,Customer 2256,Madrid,Spain,2022-06-23
+C02257,Customer 2257,Austin,United States,2022-03-23
+C02258,Customer 2258,London,United Kingdom,2022-02-07
+C02259,Customer 2259,Seattle,United States,2022-06-13
+C02260,Customer 2260,Seville,Spain,2021-03-14
+C02261,Customer 2261,Seattle,United States,2022-07-30
+C02262,Customer 2262,Marrakech,Morocco,2021-05-17
+C02263,Customer 2263,Vancouver,Canada,2021-11-20
+C02264,Customer 2264,Munich,Germany,2022-04-28
+C02265,Customer 2265,Marseille,France,2022-01-01
+C02266,Customer 2266,Chicago,United States,2021-08-15
+C02267,Customer 2267,Calgary,Canada,2021-12-18
+C02268,Customer 2268,Toronto,Canada,2022-06-29
+C02269,Customer 2269,New York,United States,2022-08-13
+C02270,Customer 2270,Edinburgh,United Kingdom,2022-12-17
+C02271,Customer 2271,Munich,Germany,2022-08-04
+C02272,Customer 2272,Seattle,United States,2022-02-27
+C02273,Customer 2273,Berlin,Germany,2022-09-11
+C02274,Customer 2274,Seattle,United States,2021-11-06
+C02275,Customer 2275,Marrakech,Morocco,2022-01-15
+C02276,Customer 2276,London,,2022-11-18
+C02277,Customer 2277,Marseille,France,2021-01-11
+C02278,Customer 2278,New York,United States,2021-04-21
+C02279,Customer 2279,Tangier,Morocco,2021-07-03
+C02280,Customer 2280,New York,United States,2022-11-27
+C02281,Customer 2281,Birmingham,United Kingdom,2021-04-18
+C02282,Customer 2282,Edinburgh,United Kingdom,2021-09-26
+C02283,Customer 2283,Montreal,Canada,2021-01-26
+C02284,Customer 2284,Birmingham,United Kingdom,2021-10-28
+C02285,Customer 2285,Toronto,Canada,2022-11-26
+C02286,Customer 2286,Berlin,Germany,2022-02-24
+C02287,Customer 2287,Los Angeles,United States,2021-09-07
+C02288,Customer 2288,Paris,France,2021-01-04
+C02289,Customer 2289,Valencia,Spain,2021-02-23
+C02290,Customer 2290,Chicago,United States,2021-03-16
+C02291,Customer 2291,Edinburgh,United Kingdom,2021-10-27
+C02292,Customer 2292,Rabat,Morocco,2021-08-26
+C02293,Customer 2293,Manchester,United Kingdom,2021-03-24
+C02294,Customer 2294,Edinburgh,United Kingdom,2021-12-01
+C02295,Customer 2295,Madrid,Spain,2021-02-06
+C02296,Customer 2296,New York,United States,2021-03-04
+C02297,Customer 2297,Marrakech,Morocco,2021-09-27
+C02298,Customer 2298,Chicago,United States,2022-09-24
+C02299,Customer 2299,New York,United States,2022-06-17
+C02300,Customer 2300,Tangier,Morocco,2021-04-09
+C02301,Customer 2301,Austin,United States,2021-12-16
+C02302,Customer 2302,Seattle,United States,2022-06-17
+C02303,Customer 2303,Madrid,Spain,2021-05-12
+C02304,Customer 2304,Tangier,Morocco,2021-09-28
+C02305,Customer 2305,Marseille,France,2021-02-22
+C02306,Customer 2306,Casablanca,Morocco,2021-05-23
+C02307,Customer 2307,Toronto,Canada,2022-06-01
+C02308,Customer 2308,Chicago,United States,2021-12-29
+C02309,Customer 2309,Birmingham,United Kingdom,2022-12-26
+C02310,Customer 2310,Rabat,Morocco,2022-05-22
+C02311,Customer 2311,Edinburgh,United Kingdom,2021-04-12
+C02312,Customer 2312,Toulouse,France,2021-06-23
+C02313,Customer 2313,Toronto,Canada,2021-09-25
+C02314,Customer 2314,Calgary,Canada,2022-09-05
+C02315,Customer 2315,Hamburg,Germany,2021-03-04
+C02316,Customer 2316,Madrid,Spain,2021-03-05
+C02317,Customer 2317,Hamburg,Germany,2021-12-18
+C02318,Customer 2318,New York,United States,2021-09-30
+C02319,Customer 2319,Hamburg,Germany,2022-04-06
+C02320,Customer 2320,Chicago,United States,2021-04-08
+C02321,Customer 2321,Madrid,Spain,2022-11-12
+C02322,Customer 2322,Birmingham,United Kingdom,2021-01-14
+C02323,Customer 2323,Tangier,Morocco,2021-05-12
+C02324,Customer 2324,Toronto,Canada,2022-06-06
+C02325,Customer 2325,Casablanca,Morocco,2022-08-01
+C02326,Customer 2326,Austin,United States,2021-02-13
+C02327,Customer 2327,Tangier,Morocco,2022-01-26
+C02328,Customer 2328,New York,United States,2022-12-29
+C02329,Customer 2329,Tangier,Morocco,2022-06-10
+C02330,Customer 2330,Los Angeles,United States,2021-12-03
+C02331,Customer 2331,Rabat,Morocco,2022-02-14
+C02332,Customer 2332,Calgary,Canada,2021-05-01
+C02333,Customer 2333,Chicago,United States,2021-10-09
+C02334,Customer 2334,Toulouse,France,2022-02-05
+C02335,Customer 2335,Chicago,United States,2022-11-23
+C02336,Customer 2336,Vancouver,Canada,2022-07-12
+C02337,Customer 2337,Toulouse,France,2021-11-28
+C02338,Customer 2338,Edinburgh,United Kingdom,2021-07-10
+C02339,Customer 2339,Los Angeles,United States,2022-03-31
+C02340,Customer 2340,Berlin,Germany,2022-09-11
+C02341,Customer 2341,Austin,United States,2022-03-29
+C02342,Customer 2342,Toronto,Canada,2021-10-15
+C02343,Customer 2343,Hamburg,Germany,2021-03-16
+C02344,Customer 2344,New York,United States,2022-09-03
+C02345,Customer 2345,Montreal,Canada,2022-09-22
+C02346,Customer 2346,Hamburg,Germany,2021-05-08
+C02347,Customer 2347,Birmingham,United Kingdom,2021-12-18
+C02348,Customer 2348,Marrakech,Morocco,2021-03-20
+C02349,Customer 2349,Rabat,Morocco,2022-08-03
+C02350,Customer 2350,Edinburgh,United Kingdom,2022-09-26
+C02351,Customer 2351,Barcelona,Spain,2021-04-07
+C02352,Customer 2352,Marrakech,Morocco,2022-09-14
+C02353,Customer 2353,New York,United States,2021-12-19
+C02354,Customer 2354,Seattle,United States,2021-07-31
+C02355,Customer 2355,Los Angeles,United States,2021-10-07
+C02356,Customer 2356,Austin,United States,2021-10-04
+C02357,Customer 2357,Calgary,Canada,2022-02-23
+C02358,Customer 2358,Tangier,Morocco,2022-10-21
+C02359,Customer 2359,London,United Kingdom,2021-08-19
+C02360,Customer 2360,Seattle,United States,2022-04-19
+C02361,Customer 2361,Seattle,United States,2021-05-23
+C02362,Customer 2362,Toulouse,France,2022-05-05
+C02363,Customer 2363,Edinburgh,United Kingdom,2021-08-17
+C02364,Customer 2364,Utrecht,Netherlands,2022-06-01
+C02365,Customer 2365,Birmingham,United Kingdom,2022-04-16
+C02366,Customer 2366,Madrid,Spain,2021-02-02
+C02367,Customer 2367,Seville,Spain,2021-09-03
+C02368,Customer 2368,Chicago,United States,2021-03-02
+C02369,Customer 2369,Munich,Germany,2021-01-02
+C02370,Customer 2370,Cologne,Germany,2022-04-26
+C02371,Customer 2371,Austin,United States,2021-12-27
+C02372,Customer 2372,Birmingham,United Kingdom,2022-08-30
+C02373,Customer 2373,New York,United States,2021-03-24
+C02374,Customer 2374,Berlin,Germany,2021-07-13
+C02375,Customer 2375,Manchester,United Kingdom,2022-01-21
+C02376,Customer 2376,New York,United States,2021-08-05
+C02377,Customer 2377,Manchester,United Kingdom,2022-09-01
+C02378,Customer 2378,New York,United States,2021-05-29
+C02379,Customer 2379,Vancouver,Canada,2022-12-08
+C02380,Customer 2380,Calgary,Canada,2022-08-02
+C02381,Customer 2381,Seville,Spain,2021-09-16
+C02382,Customer 2382,Hamburg,Germany,2022-02-28
+C02383,Customer 2383,Austin,United States,2021-09-19
+C02384,Customer 2384,Amsterdam,Netherlands,2021-02-27
+C02385,Customer 2385,Marseille,France,2021-09-03
+C02386,Customer 2386,Chicago,United States,2022-05-03
+C02387,Customer 2387,Marseille,France,2021-07-02
+C02388,Customer 2388,Lyon,France,2021-09-10
+C02389,Customer 2389,Marrakech,Morocco,2021-11-02
+C02390,Customer 2390,Birmingham,United Kingdom,2021-06-26
+C02391,Customer 2391,Chicago,United States,2022-03-22
+C02392,Customer 2392,Marseille,France,2021-05-24
+C02393,Customer 2393,Edinburgh,United Kingdom,2022-01-31
+C02394,Customer 2394,London,United Kingdom,2022-07-20
+C02395,Customer 2395,Montreal,Canada,2021-02-08
+C02396,Customer 2396,Seattle,United States,2022-02-26
+C02397,Customer 2397,Berlin,Germany,2021-07-09
+C02398,Customer 2398,Birmingham,United Kingdom,2021-06-09
+C02399,Customer 2399,Lyon,France,2022-07-20
+C02400,Customer 2400,Calgary,Canada,2022-10-12
+,Customer Unknown,Paris,France,2022-06-15
+C00120,Customer 0120,Marseille,France,2021-02-17
+C00850,Customer 0850,Berlin,France,2022-03-12

@@ -33,6 +33,8 @@ Pass `--interactive` to review conflicts at the terminal. The fictional data con
 
 The portfolio copy packages the original per-table scripts behind one demo command and corrects the derived metric formulas. The demo uses fictional records.
 
+To reproduce the pipeline on the [full synthetic RetailPulse dataset](retail_pipeline/data/), run `python retail_pipeline/run_demo.py --data-dir retail_pipeline/data`. See the [original source note](retail_pipeline/data/SOURCE_NOTE.md) for field definitions and the deliberately planted data-quality issues.
+
 ## Run the Student Performance Analyzer
 
 After installing the requirements above, initialize the fictional records and open the terminal app.
@@ -51,4 +53,10 @@ The analyzer supports weighted grades, ranking, percentiles, IQR outlier detecti
 - [lessons/](lessons/) and [exercices/](exercices/) contain the pandas lessons and multi-table practice.
 - [matplotlib/](matplotlib/) contains plotting practice and can be run with the dependencies above.
 
-The exercise scripts are kept as learning snapshots. Some read a local CSV or workbook with the filename shown in the script. Those inputs are separate from the bundled retail demo. To start with a self-contained exercise, run `python exercices/Exercice1.py`.
+The data-backed exercises include their inputs next to the scripts. Run a script from its own folder when it uses relative filenames. For example, run `cd exercices/Exercice5` and then `python main.py`.
+
+- The penguin measurements are from [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/), released under CC0. The product-filtering lesson uses a small fictional sample.
+- Exercise 4 includes the synthetic streaming dataset and its [source note](exercices/Exercice4/DATA_SOURCE.md).
+- Exercise 5 preserves the book and order tables and replaces customer names with labels. The customer table omits email and phone fields.
+- Exercise 6 uses a fictional delivery workbook with the columns the script needs.
+- For exercise 7, run `clean_products.py`, `clean_stores.py` and `clean_transactions.py` before `combine.py` and `main.py`.
